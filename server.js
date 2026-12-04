@@ -98,6 +98,15 @@ app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
 
 const SITE_URL = 'https://www.ddsmarine.com';
+
+// Analytics. Both IDs are public (they appear in every page's source).
+// Tracking only runs on the live host (see views/partials/analytics-head.ejs),
+// so local and preview copies of the site never send data.
+// LINKEDIN_PARTNER_ID: the numeric Insight Tag ID from LinkedIn Campaign
+// Manager; leave empty to keep the Insight Tag switched off.
+const GA_MEASUREMENT_ID = 'G-RGTB72YLP8';
+const LINKEDIN_PARTNER_ID = process.env.LINKEDIN_PARTNER_ID || '';
+app.locals.analytics = { gaId: GA_MEASUREMENT_ID, linkedinPartnerId: LINKEDIN_PARTNER_ID, host: 'www.ddsmarine.com' };
 const ORG_ID = SITE_URL + '/#organization';
 
 // Serialises a schema.org object for a <script type="application/ld+json">
@@ -348,6 +357,7 @@ app.get('/sitemap.xml', (req, res) => {
     { loc: '/team' },
     { loc: '/contact' },
     { loc: '/faq' },
+    { loc: '/privacy' },
     { loc: '/careers', lastmod: latestDate(careers) },
     ...careers.map((p) => ({ loc: '/careers/' + p.slug, lastmod: p.date })),
     { loc: '/blog', lastmod: latestDate(posts) },
@@ -514,6 +524,14 @@ app.get('/contact', (req, res) => {
         description: 'Get in touch with DDS Marine for your maritime operations, advisory, and commercial inquiries at our Penang headquarters.',
         path: '/contact',
         formError: req.query.error === '1'
+    });
+});
+
+app.get('/privacy', (req, res) => {
+    res.render('privacy', {
+        title: 'Privacy & Cookies | DDS Marine Energy Services',
+        description: 'How DDS Marine Energy Services handles personal data and uses cookies on ddsmarine.com, and how to change your cookie choice.',
+        path: '/privacy'
     });
 });
 

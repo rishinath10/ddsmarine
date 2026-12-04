@@ -68,6 +68,11 @@
       <div
         class="container mx-auto px-4 lg:px-8 pt-6 pb-24 sm:pb-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-slate-500">
         <p>&copy; 2026 DDS Marine Energy Services Sdn. Bhd. (1552670-D). All rights reserved.</p>
+        <p class="flex items-center gap-3">
+          <a href="/privacy" class="hover:text-gold-dark transition-colors">Privacy &amp; cookies</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="/privacy#cookie-settings" data-cookie-settings class="hover:text-gold-dark transition-colors">Cookie settings</a>
+        </p>
         <p>Fueling Global Trade, Connecting Continents.</p>
         <%# Phones: the floating visitor pill would sit on top of page text,
            so the count is shown here in the footer instead. %>
@@ -328,6 +333,7 @@
       </span>
     </button>
   </div>
+  <%- include('consent') %>
 </body>
 
 </html>

@@ -1,0 +1,97 @@
+<%#
+  Cookie consent banner + site event tracking. Pairs with analytics-head.ejs.
+  The banner only appears where analytics is enabled (the live site) and the
+  visitor has not chosen yet; "Cookie settings" in the footer reopens it.
+%>
+<div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden
+  class="fixed inset-x-0 bottom-0 z-[60] p-3 sm:p-4">
+  <div class="mx-auto max-w-3xl rounded-xl bg-navy-deep/95 backdrop-blur-xl border border-white/15 shadow-[0_16px_40px_rgba(0,0,0,0.45)] p-5 sm:p-6 flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+    <p class="font-heading text-sm text-ivory/85 leading-relaxed flex-1">
+      We use analytics cookies to understand how our site is used and to improve it. They are only set if you accept.
+      <a href="/privacy" class="text-gold-light underline underline-offset-2 hover:text-gold">Privacy &amp; cookies</a>
+    </p>
+    <div class="flex gap-3 shrink-0">
+      <button type="button" data-consent="denied"
+        class="flex-1 md:flex-none px-5 py-2.5 rounded-lg border border-white/30 text-ivory font-heading font-bold text-sm hover:border-gold hover:text-gold transition-colors">Decline</button>
+      <button type="button" data-consent="granted"
+        class="flex-1 md:flex-none px-5 py-2.5 rounded-lg bg-gold text-navy font-heading font-bold text-sm hover:bg-gold-dark transition-colors">Accept</button>
+    </div>
+  </div>
+</div>
+<script>
+  (function () {
+    var A = window.DDS_ANALYTICS || {};
+    var banner = document.getElementById('cookie-banner');
+    var liLoaded = false;
+
+    function getChoice() { try { return localStorage.getItem('dds_consent'); } catch (e) { return null; } }
+    function setChoice(v) { try { localStorage.setItem('dds_consent', v); } catch (e) {} }
+
+    // LinkedIn Insight Tag: only with consent, and only once a Partner ID is configured.
+    function loadLinkedIn() {
+      if (liLoaded || !A.enabled || !A.linkedinPartnerId) return;
+      liLoaded = true;
+      window._linkedin_partner_id = A.linkedinPartnerId;
+      window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+      window._linkedin_data_partner_ids.push(A.linkedinPartnerId);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://snap.licdn.com/li.lms-analytics/insight.min.js';
+      document.head.appendChild(s);
+    }
+
+    function apply(v) {
+      if (!A.enabled || !window.gtag) return;
+      var st = v === 'granted' ? 'granted' : 'denied';
+      gtag('consent', 'update', { analytics_storage: st, ad_storage: st, ad_user_data: st, ad_personalization: st });
+      if (st === 'granted') loadLinkedIn();
+    }
+
+    function show() { if (banner) banner.hidden = false; }
+    function hide() { if (banner) banner.hidden = true; }
+
+    if (A.enabled) {
+      var c = getChoice();
+      if (c === 'granted') loadLinkedIn();
+      if (c !== 'granted' && c !== 'denied') show();
+    }
+
+    document.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-consent]');
+      if (btn) { var v = btn.getAttribute('data-consent'); setChoice(v); apply(v); hide(); return; }
+      if (e.target.closest('[data-cookie-settings]')) { e.preventDefault(); show(); return; }
+
+      // ---- Event tracking (no-op unless analytics is enabled) ----
+      if (!A.enabled || !window.gtag) return;
+      var a = e.target.closest('a[href]');
+      if (!a) return;
+      var href = a.getAttribute('href') || '';
+      var where = location.pathname;
+      var m;
+      if ((m = href.match(/\/assets\/intelligence\/[^"']*issue-(\d+)\.pdf/i))) {
+        gtag('event', 'intelligence_pdf_download', { issue: m[1], page_location_path: where });
+      } else if (/^https:\/\/wa\.me\//i.test(href)) {
+        gtag('event', 'whatsapp_click', { page_location_path: where });
+      } else if (/^tel:/i.test(href)) {
+        gtag('event', 'phone_click', { page_location_path: where });
+      } else if (/^mailto:/i.test(href)) {
+        var subj = '';
+        try { subj = decodeURIComponent((href.split('subject=')[1] || '').split('&')[0]); } catch (err) {}
+        if (/^Application:/i.test(subj)) {
+          gtag('event', 'job_apply_click', { job_title: subj.replace(/^Application:\s*/i, ''), page_location_path: where });
+        } else {
+          gtag('event', 'email_click', { page_location_path: where });
+        }
+      } else if (href === '/dashboard') {
+        gtag('event', 'dashboard_click', { link_text: (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60), page_location_path: where });
+      } else if (/linkedin\.com\//i.test(href)) {
+        gtag('event', 'linkedin_click', { page_location_path: where });
+      }
+    });
+
+    // Contact form: the form redirects to /thankyou only after the email was sent.
+    if (A.enabled && window.gtag && location.pathname === '/thankyou') {
+      gtag('event', 'generate_lead', { form: 'contact' });
+    }
+  })();
+</script>

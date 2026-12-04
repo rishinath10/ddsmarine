@@ -1,0 +1,41 @@
+<%#
+  Google Analytics 4 (gtag.js) with Google Consent Mode v2.
+  - Runs only on the live host, so local and preview copies send nothing.
+    (For testing, localStorage.dds_analytics_force = '1' switches it on.)
+  - Everything starts "denied". GA4 then sends cookieless measurement only;
+    cookies (_ga, _ga_*) are set after the visitor clicks Accept in the
+    consent banner (views/partials/consent.ejs).
+  - The choice is remembered in localStorage (dds_consent).
+%>
+<script>
+  (function () {
+    var A = <%- JSON.stringify(locals.analytics || {}) %>;
+    var on = !!A.gaId && location.hostname === A.host;
+    try { if (localStorage.getItem('dds_analytics_force') === '1') on = !!A.gaId; } catch (e) {}
+    A.enabled = on;
+    window.DDS_ANALYTICS = A;
+    if (!on) return;
+
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    window.gtag = gtag;
+
+    var choice = null;
+    try { choice = localStorage.getItem('dds_consent'); } catch (e) {}
+    var state = choice === 'granted' ? 'granted' : 'denied';
+    gtag('consent', 'default', {
+      analytics_storage: state,
+      ad_storage: state,
+      ad_user_data: state,
+      ad_personalization: state,
+      wait_for_update: 500
+    });
+    gtag('js', new Date());
+    gtag('config', A.gaId);
+
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(A.gaId);
+    document.head.appendChild(s);
+  })();
+</script>
