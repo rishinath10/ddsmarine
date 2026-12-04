@@ -590,7 +590,6 @@ app.get('/careers', (req, res) => {
         title: 'Careers | DDS Marine Energy Services',
         description: 'Explore open roles at DDS Marine Energy Services and join our team of mariners, advisors and operators in Penang, Malaysia.',
         path: '/careers',
-        ogImage: SITE_URL + '/assets/careers-poster-open-positions-2026-12.jpg',
         postings: postings,
         posting: null
     });
