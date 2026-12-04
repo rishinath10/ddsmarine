@@ -34,6 +34,14 @@
       window._linkedin_partner_id = A.linkedinPartnerId;
       window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
       window._linkedin_data_partner_ids.push(A.linkedinPartnerId);
+      // Queue stub from LinkedIn's official snippet, so lintrk() calls made
+      // before the script arrives are kept.
+      if (!window.lintrk) {
+        window.lintrk = function (x, y) { window.lintrk.q.push([x, y]); };
+        window.lintrk.q = [];
+      }
+      // LinkedIn's <noscript> pixel is deliberately left out: it would fire
+      // without the visitor's consent.
       var s = document.createElement('script');
       s.async = true;
       s.src = 'https://snap.licdn.com/li.lms-analytics/insight.min.js';

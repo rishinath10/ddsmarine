@@ -103,9 +103,9 @@ const SITE_URL = 'https://www.ddsmarine.com';
 // Tracking only runs on the live host (see views/partials/analytics-head.ejs),
 // so local and preview copies of the site never send data.
 // LINKEDIN_PARTNER_ID: the numeric Insight Tag ID from LinkedIn Campaign
-// Manager; leave empty to keep the Insight Tag switched off.
+// Manager (DDS Marine: 10541924). Set the env var to '' to switch it off.
 const GA_MEASUREMENT_ID = 'G-RGTB72YLP8';
-const LINKEDIN_PARTNER_ID = process.env.LINKEDIN_PARTNER_ID || '';
+const LINKEDIN_PARTNER_ID = process.env.LINKEDIN_PARTNER_ID || '10541924';
 app.locals.analytics = { gaId: GA_MEASUREMENT_ID, linkedinPartnerId: LINKEDIN_PARTNER_ID, host: 'www.ddsmarine.com' };
 const ORG_ID = SITE_URL + '/#organization';
 
