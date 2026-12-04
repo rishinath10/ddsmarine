@@ -42,7 +42,31 @@
               </a>
             </div>
           <% } else { %>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Hiring posters (December 2026). Click opens the full-size JPG. -->
+            <%
+              var posters = [
+                { file: 'careers-poster-open-positions-2026-12', alt: 'DDS Marine Energy Services is hiring: 7 full-time positions' },
+                { file: 'careers-poster-front-desk-finance-2026-12', alt: 'DDS Marine Energy Services is hiring: Front Desk and Finance, Penang office' }
+              ];
+            %>
+            <div class="reveal max-w-4xl mx-auto">
+              <div class="grid md:grid-cols-2 gap-8">
+                <% posters.forEach(function(pst) { %>
+                  <a href="/assets/<%= pst.file %>.jpg" target="_blank" rel="noopener" class="block rounded-2xl overflow-hidden shadow-elegant card-lift">
+                    <picture>
+                      <source srcset="/assets/<%= pst.file %>.webp" type="image/webp" />
+                      <img src="/assets/<%= pst.file %>.jpg" alt="<%= pst.alt %>" width="1200" height="1500" loading="lazy" decoding="async" class="block w-full h-auto" />
+                    </picture>
+                  </a>
+                <% }); %>
+              </div>
+              <p class="mt-6 text-center text-navy/60 text-sm leading-relaxed">
+                Apply by email to <a href="mailto:info@ddsmarine.com" class="text-gold-dark font-medium hover:text-gold transition-colors">info@ddsmarine.com</a>
+                or WhatsApp <a href="https://wa.me/60165063003" target="_blank" rel="noopener" class="text-gold-dark font-medium hover:text-gold transition-colors">+60 16-506 3003</a>, stating the position.
+              </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
               <% postings.forEach(function(posting) { %>
                 <article class="reveal bg-white rounded-2xl overflow-hidden shadow-elegant border border-slate-200/60 card-lift">
                   <div class="p-8">
