@@ -2303,5 +2303,465 @@
     },
     "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-018.pdf",
     "published": true
+  },
+  {
+    "slug": "issue-019",
+    "issueNumber": 19,
+    "title": "DDS Weekly Maritime Intelligence — Issue 019",
+    "headline": "Oil Falls, the Danger Does Not",
+    "date": "2026-12-04",
+    "coverImage": "/assets/hero-ship.jpg",
+    "excerpt": "Five ships are hit around Hormuz and the Houthis threaten Saudi Red Sea ports, yet Brent slips to about US$92. Singapore VLSFO is cheaper but lead times stretch to 15–29 days.",
+    "stats": [
+      {
+        "label": "Brent Crude",
+        "value": "About US$92/bbl",
+        "change": "▼ Friday morning, Feb contract; about 3% lower on the week",
+        "direction": "down"
+      },
+      {
+        "label": "WTI Crude",
+        "value": "About US$84/bbl",
+        "change": "▬ little changed; sources differ on direction",
+        "direction": "flat"
+      },
+      {
+        "label": "Ships Hit",
+        "value": "5",
+        "change": "▲ 27 Nov – 4 Dec, plus a fire off Fujairah; IRGC claims 7+ more, unverified",
+        "direction": "up"
+      },
+      {
+        "label": "Singapore VLSFO",
+        "value": "US$800–865/mt",
+        "change": "▼ down US$30 on Integr8; ENGINE December average US$801",
+        "direction": "down"
+      },
+      {
+        "label": "Singapore Lead Times",
+        "value": "15–29 days",
+        "change": "▲ VLSFO, up from 12–14; LSMGO 8–12; HSFO 10–15 (ENGINE)",
+        "direction": "up"
+      },
+      {
+        "label": "Fujairah Premium",
+        "value": "–US$2 to +25/mt",
+        "change": "▬ Fujairah back near parity with Singapore (ENGINE)",
+        "direction": "flat"
+      }
+    ],
+    "ceoQuote": "Oil fell this week. The danger to ships and their crews did not.",
+    "riskLevel": "Critical",
+    "contentFile": "content/intelligence/issue-019.md",
+    "highlights": [
+      "Five ships hit around Hormuz, including the LNG carrier Glasgow; a tanker catches fire off Fujairah",
+      "Houthis tell ships to leave four Saudi Red Sea ports, including Yanbu and Jeddah",
+      "US says it seeks no agreement; Iran says the strait stays closed until its conditions are met",
+      "Brent falls about 3% to around US$92 as US crude stocks rise for a fourth week",
+      "Singapore VLSFO US$800–865, but lead times lengthen to 15–29 days; Port Klang supply constrained",
+      "Treasury targets United Bank Limited UAE over Iranian shadow banking",
+      "Correction: the missing Jordanian seafarer was found dead on 25 November",
+      "Seven-Day Outlook"
+    ],
+    "dashboard": {
+      "dataCutoff": "2026-12-04",
+      "coverage": "27 November – 4 December 2026",
+      "summary": "Oil fell this week even as the attacks continued. For our corridor, the story is delivery time: Singapore VLSFO now needs 15–29 days' notice.",
+      "bluf": [
+        {
+          "title": "Five ships hit, a tanker on fire",
+          "text": "Leader, Dorra, a tug, a tanker on the US southern route and the LNG carrier Glasgow were hit; no crew were hurt. A tanker caught fire off Fujairah on 4 December, injuring crew."
+        },
+        {
+          "title": "Saudi Red Sea ports threatened",
+          "text": "The Houthis told ships to leave Yanbu, Jeddah, King Fahd Industrial Port and Jazan. Yanbu is where Saudi crude piped around Hormuz is loaded."
+        },
+        {
+          "title": "Oil falls on US stocks",
+          "text": "Brent (February contract) fell about 3% to around US$92 as US crude stocks rose for a fourth week, to 422.2m bbl."
+        },
+        {
+          "title": "Cheaper fuel, much longer waits",
+          "text": "Singapore VLSFO fell to US$800–865/mt, but lead times stretched to 15–29 days. Port Klang supply is constrained across all grades."
+        }
+      ],
+      "oil": [
+        {
+          "label": "Brent crude (Feb)",
+          "value": "About US$92/bbl",
+          "note": "About 3% lower on the week",
+          "direction": "down",
+          "source": "The National / Integr8 / ENGINE"
+        },
+        {
+          "label": "WTI crude",
+          "value": "About US$84/bbl",
+          "note": "Little changed; sources differ",
+          "direction": "flat",
+          "source": "The National / Integr8"
+        },
+        {
+          "label": "US crude stocks",
+          "value": "422.2m bbl",
+          "note": "Up 3.3m bbl, a fourth weekly rise",
+          "direction": "up",
+          "source": "EIA, week to 27 Nov"
+        }
+      ],
+      "oilPriceNote": "Friday morning",
+      "brentWeek": [
+        {
+          "label": "Fri 27 Nov (Jan)",
+          "value": 97.0,
+          "kind": "January contract, Issue 018"
+        },
+        {
+          "label": "Tue 1 Dec (SGT)",
+          "value": 91.2,
+          "kind": "17:00 SGT"
+        },
+        {
+          "label": "Tue 1 Dec",
+          "value": 94.79,
+          "kind": "settle"
+        },
+        {
+          "label": "Wed 2 Dec",
+          "value": 95.33,
+          "kind": "settle"
+        },
+        {
+          "label": "Thu 3 Dec",
+          "value": 92.94,
+          "kind": "settle"
+        },
+        {
+          "label": "Fri 4 Dec",
+          "value": 91.22,
+          "kind": "17:00 SGT"
+        }
+      ],
+      "brentWeekNote": "US$/bbl; last Friday's January close, then the February contract from 1 December (ENGINE, Integr8, The National)",
+      "baseCase": "Brent (February) trades US$86–98 next week. Confirmed damage at a Saudi export terminal, or Iran acting on its threats against the blockade, could push it above US$96; further US stock builds would pull it toward the low US$80s.",
+      "bunkers": [
+        {
+          "grade": "VLSFO",
+          "hub": "Singapore",
+          "low": 800,
+          "high": 865,
+          "prevLow": 861,
+          "prevHigh": 895
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Singapore",
+          "low": 600,
+          "high": 606,
+          "prevLow": 605,
+          "prevHigh": 655
+        },
+        {
+          "grade": "LSMGO",
+          "hub": "Singapore",
+          "low": 1050,
+          "high": 1050,
+          "prevLow": 1100,
+          "prevHigh": 1130
+        },
+        {
+          "grade": "VLSFO",
+          "hub": "Fujairah",
+          "low": 815,
+          "high": 815,
+          "prevLow": 815,
+          "prevHigh": 815
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Fujairah",
+          "low": 585,
+          "high": 585,
+          "prevLow": 585,
+          "prevHigh": 585
+        }
+      ],
+      "bunkerNote": "Singapore VLSFO spans ENGINE's December-to-date average (US$801) and Integr8's early-Friday US$865; LSMGO and Fujairah figures are Integr8 indications. Lead times: VLSFO 15–29 days, HSFO 10–15, LSMGO 8–12. Hong Kong offers about seven days.",
+      "premiumHistory": [
+        {
+          "issue": 9,
+          "label": "25 Sep",
+          "low": 85,
+          "high": 122
+        },
+        {
+          "issue": 10,
+          "label": "2 Oct",
+          "low": 85,
+          "high": 85
+        },
+        {
+          "issue": 11,
+          "label": "9 Oct",
+          "low": 75,
+          "high": 82
+        },
+        {
+          "issue": 12,
+          "label": "16 Oct",
+          "low": 50,
+          "high": 66
+        },
+        {
+          "issue": 13,
+          "label": "23 Oct",
+          "low": 33,
+          "high": 40
+        },
+        {
+          "issue": 14,
+          "label": "30 Oct",
+          "low": -12,
+          "high": -5
+        },
+        {
+          "issue": 15,
+          "label": "6 Nov",
+          "low": 0,
+          "high": 22
+        },
+        {
+          "issue": 16,
+          "label": "13 Nov",
+          "low": -60,
+          "high": 5
+        },
+        {
+          "issue": 17,
+          "label": "20 Nov",
+          "low": -15,
+          "high": -14
+        },
+        {
+          "issue": 18,
+          "label": "27 Nov",
+          "low": -46,
+          "high": -23
+        },
+        {
+          "issue": 19,
+          "label": "4 Dec",
+          "low": -2,
+          "high": 25
+        }
+      ],
+      "incidentsNote": "Attacks continue on ships leaving the strait, including on the US-designated southern route, and now on gas carriers. Correction to Issue 018: the missing Jordanian officer was found dead off Ras Al Khaimah on 25 November.",
+      "claimsTitle": "Claims and unconfirmed reports",
+      "incidents": [
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "4 Dec",
+          "location": "9 nm E of Fujairah",
+          "outcome": "Engine-room fire; crew injured; cause unconfirmed.",
+          "source": "UKMTO / Reuters"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Glasgow (LNG carrier, Liberia)",
+          "date": "2 Dec",
+          "location": "Leaving the strait",
+          "outcome": "Projectile; crew safe; damage unknown.",
+          "source": "UKMTO 229-26 / gCaptain"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named (Liberia)",
+          "date": "29 Nov",
+          "location": "US southern route",
+          "outcome": "Minor damage; continued its voyage.",
+          "source": "Ambrey / Seatrade"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tug, not named",
+          "date": "28 Nov",
+          "location": "~10 nm NE of Dibba",
+          "outcome": "Hit by projectile; no injuries.",
+          "source": "UKMTO 228-26"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Dorra (tanker, Saudi Arabia)",
+          "date": "28 Nov",
+          "location": "Omani waters, outbound",
+          "outcome": "Port side hit, believed by drone.",
+          "source": "Vanguard / Seatrade"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Leader (tanker, Liberia)",
+          "date": "27 Nov",
+          "location": "~6 nm N of Khasab, outbound",
+          "outcome": "Drone hit; small fire went out; crew safe.",
+          "source": "Vanguard / UKMTO 226-26"
+        },
+        {
+          "status": "claim",
+          "vessel": "Three tankers",
+          "date": "3–4 Dec",
+          "location": "N of Khasab and off Musandam",
+          "outcome": "IRGC: hit mines; unverified.",
+          "source": "Tasnim / Rudaw"
+        },
+        {
+          "status": "claim",
+          "vessel": "Tanker",
+          "date": "3 Dec",
+          "location": "Strait of Hormuz",
+          "outcome": "IRGC: mine, fire, explosion; unverified.",
+          "source": "IRGC / Al Jazeera"
+        },
+        {
+          "status": "claim",
+          "vessel": "Three tankers",
+          "date": "1 Dec",
+          "location": "N of Khasab",
+          "outcome": "IRGC: hit mines, one on fire; unverified. CENTCOM called it \"a lie\".",
+          "source": "IRGC / CENTCOM"
+        }
+      ],
+      "hormuz": [
+        {
+          "value": "107",
+          "label": "Crossings in the week to 29 November, down 18%",
+          "source": "MarineTraffic"
+        },
+        {
+          "value": "33+",
+          "label": "Confirmed attacks in November, 18 on crude tankers",
+          "source": "Analyst Noam Raydan"
+        },
+        {
+          "value": "150+",
+          "label": "Incidents since the war began",
+          "source": "IMO"
+        },
+        {
+          "value": "53%",
+          "label": "Oil leaving Hormuz against pre-war levels",
+          "source": "Kpler, 7 days to 1 Dec"
+        }
+      ],
+      "riskAdvice": "Confirm war-risk and hull cover at nomination for any Gulf call, for anchorages off Fujairah, Khor Fakkan and Dibba, and now for Saudi Red Sea ports including Yanbu and Jeddah. For transits past Musandam, follow US-facilitated transit guidance, keep crews clear of the engine room where possible, and report any approach to UKMTO.",
+      "freight": [
+        {
+          "market": "VLCC",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Gulf rates steady; Basra deferrals."
+        },
+        {
+          "market": "Suezmax",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Firmer in the Atlantic."
+        },
+        {
+          "market": "Aframax",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Returning shadow-fleet tonnage."
+        },
+        {
+          "market": "LR2",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Gulf product exports exposed."
+        },
+        {
+          "market": "LR1",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Firm alongside LR2."
+        },
+        {
+          "market": "MR Pacific",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Low Asian distillate stocks."
+        },
+        {
+          "market": "MR Atlantic",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Russian fuel infrastructure attacks."
+        },
+        {
+          "market": "LPG",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Saudi export ports under threat."
+        },
+        {
+          "market": "LNG",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "LNG carrier Glasgow hit on 2 Dec."
+        }
+      ],
+      "freightSignal": "All scores are unchanged this week. Crude tankers hold at 4/5; product tankers, LPG and Singapore-linked clean trades stay at 5/5.",
+      "outlookPeriod": "5 to 11 December 2026",
+      "outlook": [
+        {
+          "market": "Crude oil",
+          "base": "Brent (Feb) US$86–98.",
+          "up": "Saudi terminal damage confirmed; Iran acts against the blockade.",
+          "down": "More US stock builds; surplus forecasts dominate."
+        },
+        {
+          "market": "Crude tankers",
+          "base": "Steady at 4/5.",
+          "up": "Saudi Red Sea loadings disrupted.",
+          "down": "Returning shadow-fleet ships weigh on rates."
+        },
+        {
+          "market": "Product tankers",
+          "base": "Firm on thin product stocks.",
+          "up": "Strikes on Saudi refineries or ports.",
+          "down": "Product stocks rebuild."
+        },
+        {
+          "market": "Bunkers",
+          "base": "Singapore VLSFO US$780–870; lead times 15–29 days.",
+          "up": "Prices follow any oil spike.",
+          "down": "Forward curve's easing arrives sooner."
+        },
+        {
+          "market": "Southeast Asia",
+          "base": "December slots fill; Port Klang tight.",
+          "up": "Supply problems spread to other ports.",
+          "down": "Regional supply improves."
+        }
+      ],
+      "watch": [
+        "Confirmation, or denial, of damage at Ras Tanura, and whether ships leave Yanbu and Jeddah.",
+        "Iran's \"plans at sea\" against the US blockade, and further attacks on ships leaving the strait.",
+        "The next EIA stock report, and whether US supply keeps Brent near US$90.",
+        "Singapore December bookings and lead times; Port Klang availability.",
+        "Further US action against UAE banks linked to Iran, and the UN Security Council's response to Saudi Arabia's request on the Houthis."
+      ],
+      "sources": "Integr8 Fuels, ENGINE, The National, Arab News, Seatrade Maritime, gCaptain, UKMTO, Vanguard, Ambrey, CENTCOM, Al Jazeera, Rudaw, oilprice.com, EIA, Kpler, US Treasury and DDS Marine market intelligence."
+    },
+    "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-019.pdf",
+    "published": true
   }
 ]
