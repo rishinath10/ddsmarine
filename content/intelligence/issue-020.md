@@ -50,6 +50,8 @@ Confirmed incidents and unverified claims, 4–11 December 2026.
 
 *Full details of the Fujairah anchorage strikes, including ship names and times, were not available to DDS this week: the UKMTO website could not be reached. Vessel names are given only where a named source reports them.*
 
+<!--break-->
+
 **Hormuz in numbers**
 
 | Measure | Figure | Source |
@@ -110,6 +112,8 @@ Friday prices across several public sources; cut-off Friday 11 December 2026.
 
 *Sources: The National, Integr8, Trading Economics.*
 
+<!--break-->
+
 **Brent at each issue's cut-off**
 
 | Issue | Brent, US$/bbl |
@@ -121,7 +125,6 @@ Friday prices across several public sources; cut-off Friday 11 December 2026.
 | Issue 019 (4 Dec) | ~92 |
 | Issue 020 (11 Dec) | ~85 |
 
-<!--break-->
 
 **Market interpretation.** Politics moved the price this week. The change of government in Israel and the House vote in Washington both pointed towards an end to the war, and traders sold. Brent fell about 6% on Friday alone. Pepperstone's Dilin Wu cautioned that neither development guarantees de-escalation on the ground, and the attacks at sea did not stop.
 
@@ -211,6 +214,8 @@ Price across the hubs.
 | Issue 018 (27 Nov) | –US$23 to –46/mt |
 | Issue 019 (4 Dec) | –US$2 to +US$25/mt |
 | Issue 020 (11 Dec) | About –US$20/mt (Integr8 only) |
+
+<!--break-->
 
 **Hi-5 spread (VLSFO minus HSFO), Integr8, 11 December**
 
