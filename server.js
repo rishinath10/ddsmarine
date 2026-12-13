@@ -88,14 +88,30 @@ app.use((req, res, next) => {
   }
   next();
 });
+app.disable('x-powered-by');
+// Standard security headers. No full Content-Security-Policy yet: the site
+// loads Tailwind, Alpine, Google Analytics and LinkedIn from CDNs with inline
+// scripts, so only framing is restricted (stops clickjacking).
+app.use((req, res, next) => {
+  res.set({
+    'Strict-Transport-Security': 'max-age=31536000; includeSubDomains',
+    'X-Content-Type-Options': 'nosniff',
+    'X-Frame-Options': 'SAMEORIGIN',
+    'Content-Security-Policy': "frame-ancestors 'self'",
+    'Referrer-Policy': 'strict-origin-when-cross-origin',
+    'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), payment=()',
+    'Cross-Origin-Opener-Policy': 'same-origin'
+  });
+  next();
+});
 app.use(compression());
 app.use('/assets', express.static(path.join(__dirname, 'assets')));
 // Behind Dokploy's Traefik proxy (one hop): use X-Forwarded-For so each
 // visitor's real IP reaches the visitor counter, not the proxy's.
 app.set('trust proxy', 1);
 app.use(visitorCounter);
-app.use(bodyParser.urlencoded({ extended: true }));
-app.use(bodyParser.json());
+app.use(bodyParser.urlencoded({ extended: false, limit: '20kb' }));
+app.use(bodyParser.json({ limit: '20kb' }));
 
 const SITE_URL = 'https://www.ddsmarine.com';
 
@@ -754,16 +770,46 @@ app.get('/intelligence/:slug', (req, res) => {
 });
 
 // Contact form handler — sends the lead to LEAD_TO_EMAIL via Resend.
-app.post('/send-mail', async (req, res) => {
-    const { name, company, email, phone, subject, message } = req.body;
+// Contact-form flood protection: at most 5 submissions per visitor IP per
+// hour, held in memory (resets on restart, which is fine for this purpose).
+const FORM_LIMIT = 5, FORM_WINDOW_MS = 60 * 60 * 1000;
+const formHits = new Map();
+function formRateLimited(ip) {
+    const now = Date.now();
+    const hits = (formHits.get(ip) || []).filter(t => now - t < FORM_WINDOW_MS);
+    hits.push(now);
+    formHits.set(ip, hits);
+    if (formHits.size > 5000) {
+        for (const [k, v] of formHits) if (!v.some(t => now - t < FORM_WINDOW_MS)) formHits.delete(k);
+    }
+    return hits.length > FORM_LIMIT;
+}
+const FIELD_MAX = { name: 120, company: 160, email: 200, phone: 40, subject: 200, message: 5000 };
+const EMAIL_RE = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
 
-    if (!name || !email || !subject || !message) {
+// Contact form handler — sends the lead to LEAD_TO_EMAIL via Resend.
+app.post('/send-mail', async (req, res) => {
+    const body = req.body || {};
+    // Honeypot: the "website" field is hidden from people; bots fill it in.
+    // Pretend success so the bot learns nothing.
+    if (body.website) return res.redirect('/thankyou');
+
+    const f = {};
+    for (const k of Object.keys(FIELD_MAX)) f[k] = typeof body[k] === 'string' ? body[k].trim() : '';
+    const { name, company, email, phone, subject, message } = f;
+
+    if (!name || !email || !subject || !message || !EMAIL_RE.test(email) ||
+        Object.keys(FIELD_MAX).some(k => f[k].length > FIELD_MAX[k])) {
+        return res.redirect('/contact?error=1');
+    }
+    if (formRateLimited(req.ip)) {
+        console.warn('Contact form rate limit hit');
         return res.redirect('/contact?error=1');
     }
 
     try {
-        await sendLeadEmail({ name, company, email, phone, subject, message });
-        console.log(`Contact form lead sent to ${LEAD_TO_EMAIL} from ${name} (${email}) - Subject: ${subject}`);
+        await sendLeadEmail({ name, company, email, phone, subject: subject.replace(/[\r\n]+/g, ' '), message });
+        console.log(`Contact form lead sent to ${LEAD_TO_EMAIL} - Subject: ${subject}`);
         res.redirect('/thankyou');
     } catch (err) {
         console.error('Failed to send contact form email:', err.message);
