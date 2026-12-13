@@ -13,10 +13,10 @@
     var heroRiskHigh = ['CRITICAL', 'SEVERE', 'HIGH'].indexOf(heroRisk) !== -1;
     var heroFigures = [{ label: 'Brent', value: heroStat('Brent Crude') }, { label: 'Singapore VLSFO', value: heroStat('Singapore VLSFO') }].filter(function (f) { return f.value; });
     var heroProof = [
-      { value: '50+', label: 'STS operations' },
-      { value: '6', label: 'Vessels chartered' },
-      { value: '10+', label: 'Strategic partners' },
-      { value: '7', label: 'Offices' }
+      { value: '200+', label: 'STS operations' },
+      { value: '400M', label: 'Barrels moved' },
+      { value: 'Zero', label: 'Spills' },
+      { value: 'Zero', label: 'Accidents' }
     ];
   %>
   <section class="relative min-h-[100svh] flex flex-col overflow-hidden bg-navy-deep">
@@ -150,16 +150,32 @@
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Founded</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="50">0</span>+</div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="200">0</span>+</div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Successful STS Operations</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums"><span class="count-up" data-target="6">0</span></div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums">400M</div>
+          <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Barrels Moved</div>
+        </div>
+        <div class="reveal p-6 border-r border-b border-white/10">
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums">Zero</div>
+          <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Spills</div>
+        </div>
+        <div class="reveal p-6 border-r border-b border-white/10">
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums">Zero</div>
+          <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Accidents</div>
+        </div>
+        <div class="reveal p-6 border-r border-b border-white/10">
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="6">0</span></div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Vessels Chartered</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="10">0</span>+</div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums"><span class="count-up" data-target="10">0</span>+</div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Strategic Partners</div>
+        </div>
+        <div class="reveal p-6 border-r border-b border-white/10">
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="7">0</span></div>
+          <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Offices</div>
         </div>
       </div>
 
