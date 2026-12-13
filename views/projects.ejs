@@ -62,5 +62,50 @@
   <div class="p-6"><h3 class="font-heading text-xl font-semibold">Pilotage &mdash; Malaysia, Indonesia, Singapore, Taiwan, Hong Kong</h3><p class="mt-2 text-sm text-slate-600 leading-relaxed">Deep-draft pilotage for VLCC class vessels in restricted waters.</p></div>
 </article></div></div></section>
 
+<%# Field gallery: real DDS operations. Add photos by adding entries here
+    (put a .webp and a .jpg with the same name in assets/gallery). %>
+<% var gallery = [
+  { file: 'sts-ops-01', w: 1280, h: 960, caption: 'VLCC-to-VLCC ship-to-ship transfer at dusk', alt: 'Two VLCC tankers moored alongside for a ship-to-ship transfer at dusk, with cargo hose cranes rigged' },
+  { file: 'sts-ops-02', w: 1280, h: 720, caption: 'Night transfer under deck floodlights', alt: 'Two tankers alongside each other at night during an STS operation, decks lit by floodlights' },
+  { file: 'sts-ops-03', w: 1280, h: 960, caption: 'Hoses connected across the manifold', alt: 'View along a VLCC deck towards the receiving tanker, with cranes handling transfer hoses at sunset' },
+  { file: 'sts-ops-04', w: 720, h: 1280, caption: 'Round-the-clock operations', alt: 'Vertical night view between two tankers moored together for a ship-to-ship transfer' }
+]; %>
+<section class="pb-24" x-data="{ open: false, i: 0, n: <%= gallery.length %>, show(k) { this.i = k; this.open = true; }, next() { this.i = (this.i + 1) % this.n; }, prev() { this.i = (this.i + this.n - 1) % this.n; } }" @keydown.escape.window="open = false" @keydown.arrow-right.window="open && next()" @keydown.arrow-left.window="open && prev()">
+  <div class="container mx-auto px-4 lg:px-8">
+    <p class="reveal font-heading text-xs uppercase tracking-[0.3em] text-gold-dark font-bold">Gallery</p>
+    <h2 class="reveal mt-3 font-heading text-3xl md:text-4xl font-semibold text-navy">From the field: STS operations</h2>
+    <p class="reveal mt-4 text-slate-600 max-w-2xl leading-relaxed">Photographs from DDS Marine ship-to-ship transfer operations, by day and by night.</p>
+    <div class="mt-10 grid sm:grid-cols-2 gap-4 md:gap-6">
+      <% gallery.forEach(function (g, k) { %>
+      <figure class="reveal group">
+        <button type="button" @click="show(<%= k %>)" class="block w-full relative aspect-[4/3] overflow-hidden rounded-2xl bg-navy-deep focus:outline-none focus-visible:ring-2 focus-visible:ring-gold" aria-label="Open photo: <%= g.caption %>">
+          <picture>
+            <source srcset="/assets/gallery/<%= g.file %>.webp" type="image/webp">
+            <img src="/assets/gallery/<%= g.file %>.jpg" alt="<%= g.alt %>" width="<%= g.w %>" height="<%= g.h %>" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"/>
+          </picture>
+          <span class="absolute inset-0 bg-gradient-to-t from-navy-deep/70 via-transparent to-transparent"></span>
+          <figcaption class="absolute left-4 right-4 bottom-4 text-left font-heading text-sm md:text-base font-semibold text-ivory"><%= g.caption %></figcaption>
+        </button>
+      </figure>
+      <% }); %>
+    </div>
+  </div>
+
+  <div x-show="open" x-cloak x-transition.opacity class="fixed inset-0 z-[100] bg-navy-deep/95 flex items-center justify-center p-4" @click.self="open = false" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button type="button" @click="open = false" class="absolute top-4 right-4 h-11 w-11 rounded-full border border-white/30 text-ivory text-2xl hover:border-gold hover:text-gold" aria-label="Close">&times;</button>
+    <button type="button" @click="prev()" class="absolute left-2 md:left-6 h-11 w-11 rounded-full border border-white/30 text-ivory text-xl hover:border-gold hover:text-gold" aria-label="Previous photo">&#8249;</button>
+    <button type="button" @click="next()" class="absolute right-2 md:right-6 h-11 w-11 rounded-full border border-white/30 text-ivory text-xl hover:border-gold hover:text-gold" aria-label="Next photo">&#8250;</button>
+    <% gallery.forEach(function (g, k) { %>
+    <figure x-show="i === <%= k %>" class="max-w-6xl w-full flex flex-col items-center">
+      <picture>
+        <source srcset="/assets/gallery/<%= g.file %>.webp" type="image/webp">
+        <img src="/assets/gallery/<%= g.file %>.jpg" alt="<%= g.alt %>" loading="lazy" decoding="async" class="max-h-[80vh] w-auto max-w-full rounded-xl object-contain"/>
+      </picture>
+      <figcaption class="mt-4 font-heading text-sm text-ivory/80"><%= g.caption %> <span class="text-ivory/40">&middot; <%= k + 1 %> / <%= gallery.length %></span></figcaption>
+    </figure>
+    <% }); %>
+  </div>
+</section>
+
 
 <%- include('partials/footer') %>
