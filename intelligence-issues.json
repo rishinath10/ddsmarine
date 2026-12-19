@@ -3224,5 +3224,477 @@
     },
     "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-020.pdf",
     "published": true
+  },
+  {
+    "slug": "issue-021",
+    "issueNumber": 21,
+    "title": "DDS Weekly Maritime Intelligence — Issue 021",
+    "headline": "No Quiet Link Left in the Chain",
+    "date": "2026-12-18",
+    "coverImage": "/assets/hero-ship.jpg",
+    "excerpt": "Tankers are hit at Basra, in the northern Gulf, in the strait, off Fujairah and off Djibouti, where the Lilac sinks — the most attacks in a day since the war began. Brent rebounds to about US$88–89.5 after a four-month low; Singapore VLSFO eases to US$779–785 but lead times lengthen to 12–20 days.",
+    "stats": [
+      {
+        "label": "Brent Crude",
+        "value": "About US$88–89.5/bbl",
+        "change": "▲ Friday, Feb contract; about 3–5% higher on the week after a four-month low on Wednesday",
+        "direction": "up"
+      },
+      {
+        "label": "WTI Crude",
+        "value": "About US$80–81/bbl",
+        "change": "▲ Reuters 81.30 (04:20 GMT Fri); Integr8 prior-day settle 79.93",
+        "direction": "up"
+      },
+      {
+        "label": "Ships Hit",
+        "value": "At least 11",
+        "change": "▲ 12–17 Dec, up from 6; one sank off Djibouti. IRGC claims 13 more, unverified",
+        "direction": "up"
+      },
+      {
+        "label": "Singapore VLSFO",
+        "value": "US$779–785/mt",
+        "change": "▼ Integr8 785, down US$10; ENGINE 779; December average US$791",
+        "direction": "down"
+      },
+      {
+        "label": "Singapore Lead Times",
+        "value": "12–20 days",
+        "change": "▲ VLSFO on Friday, after 5–13 on Monday; HSFO 12–15; LSMGO 4–8 (ENGINE)",
+        "direction": "up"
+      },
+      {
+        "label": "Fujairah Premium",
+        "value": "–US$7 to +10/mt",
+        "change": "▬ swung to +US$19 on Thursday, then back below Singapore on Friday",
+        "direction": "flat"
+      }
+    ],
+    "ceoQuote": "There is no quiet link left in the chain.",
+    "riskLevel": "Critical",
+    "contentFile": "content/intelligence/issue-021.md",
+    "highlights": [
+      "Most tankers hit in a day since the war began: Basra, Ras al-Khafji, Fujairah, the strait and Djibouti",
+      "Tanker Lilac sinks 33 nm NE of Djibouti; 19 rescued, 4–7 missing",
+      "IRGC announces a “new phase” in Hormuz and says it will watch “unauthorised” STS; CENTCOM rejects mine claims",
+      "Iran to bar ships that call at Israeli ports from 1 January 2027; EU 22nd package bans Russian-insured tankers",
+      "Brent rebounds about 3–5% to around US$88–89.5 after a four-month low",
+      "Singapore VLSFO US$779–785, but lead times lengthen to 12–20 days; Port Klang still tight",
+      "All DDS freight scores unchanged",
+      "Seven-Day Outlook"
+    ],
+    "dashboard": {
+      "dataCutoff": "2026-12-18",
+      "coverage": "12–18 December 2026",
+      "summary": "The war reached the whole supply chain: tankers were hit loading, bunkering, in transit and at transfer hubs, and the Lilac sank off Djibouti. Oil rebounded from a four-month low; Singapore fuel is a little cheaper but slower to get.",
+      "bluf": [
+        {
+          "title": "Record day of attacks",
+          "text": "On 16–17 December tankers were hit near Basra, east of Ras al-Khafji, off Fujairah, in the strait and off Djibouti. At least 11 ships were reported hit in the week, up from six."
+        },
+        {
+          "title": "Lilac sinks off Djibouti",
+          "text": "The Dominica-flagged tanker sank 33 nm north-east of Djibouti. Nineteen crew were rescued; four to seven are missing. The Houthis have not claimed it."
+        },
+        {
+          "title": "Iran targets STS and Israeli port calls",
+          "text": "The IRGC announced a “new phase” of traffic control and closer watch on “unauthorised” STS. From 1 January 2027 Iran says it will bar ships that have called at Israeli ports."
+        },
+        {
+          "title": "Oil up, Singapore lead times longer",
+          "text": "Brent rose about 3–5% to US$88–89.5 after a four-month low. Singapore VLSFO eased to US$779–785/mt, but lead times lengthened to 12–20 days."
+        }
+      ],
+      "oil": [
+        {
+          "label": "Brent crude (Feb)",
+          "value": "About US$88–89.5/bbl",
+          "note": "About 3–5% higher on the week, after a four-month low on Wednesday",
+          "direction": "up",
+          "source": "ENGINE / Reuters / Integr8"
+        },
+        {
+          "label": "WTI crude",
+          "value": "About US$80–81/bbl",
+          "note": "On course for a weekly gain above 5%",
+          "direction": "up",
+          "source": "Reuters / Integr8"
+        },
+        {
+          "label": "US crude stocks",
+          "value": "422.5m bbl",
+          "note": "Down 2.1m bbl, the first fall in six weeks",
+          "direction": "down",
+          "source": "EIA, week to 11 Dec"
+        }
+      ],
+      "oilPriceNote": "Friday, 17:00 SGT",
+      "brentWeek": [
+        {
+          "label": "Fri 11 Dec",
+          "value": 85.96,
+          "kind": "Issue 020"
+        },
+        {
+          "label": "Mon 14 Dec",
+          "value": 85.56,
+          "kind": "17:00 SGT"
+        },
+        {
+          "label": "Tue 15 Dec",
+          "value": 84.14,
+          "kind": "17:00 SGT"
+        },
+        {
+          "label": "Wed 16 Dec",
+          "value": 83.66,
+          "kind": "17:00 SGT"
+        },
+        {
+          "label": "Thu 17 Dec",
+          "value": 87.75,
+          "kind": "17:00 SGT"
+        },
+        {
+          "label": "Fri 18 Dec",
+          "value": 88.6,
+          "kind": "17:00 SGT"
+        }
+      ],
+      "brentWeekNote": "US$/bbl, February contract (ENGINE 17:00 SGT; Issue 020 close)",
+      "baseCase": "Brent (February) trades US$84–95 next week. Further attacks on loading ports or STS hubs could push it above US$92; a pause in attacks would return the focus to the 2027 surplus and the high US$70s to low US$80s.",
+      "bunkers": [
+        {
+          "grade": "VLSFO",
+          "hub": "Singapore",
+          "low": 779,
+          "high": 785,
+          "prevLow": 795,
+          "prevHigh": 807
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Singapore",
+          "low": 570,
+          "high": 570,
+          "prevLow": 570,
+          "prevHigh": 570
+        },
+        {
+          "grade": "LSMGO",
+          "hub": "Singapore",
+          "low": 970,
+          "high": 970,
+          "prevLow": 970,
+          "prevHigh": 970
+        },
+        {
+          "grade": "VLSFO",
+          "hub": "Fujairah",
+          "low": 795,
+          "high": 795,
+          "prevLow": 775,
+          "prevHigh": 775
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Fujairah",
+          "low": 575,
+          "high": 575,
+          "prevLow": 560,
+          "prevHigh": 560
+        }
+      ],
+      "bunkerNote": "Singapore VLSFO spans ENGINE's 17:00 SGT US$779 and Integr8's early-Friday US$785; HSFO, LSMGO and Fujairah figures are Integr8 indications. Lead times: VLSFO 12–20 days, HSFO 12–15, LSMGO 4–8.",
+      "premiumHistory": [
+        {
+          "issue": 9,
+          "label": "25 Sep",
+          "low": 85,
+          "high": 122
+        },
+        {
+          "issue": 10,
+          "label": "2 Oct",
+          "low": 85,
+          "high": 85
+        },
+        {
+          "issue": 11,
+          "label": "9 Oct",
+          "low": 75,
+          "high": 82
+        },
+        {
+          "issue": 12,
+          "label": "16 Oct",
+          "low": 50,
+          "high": 66
+        },
+        {
+          "issue": 13,
+          "label": "23 Oct",
+          "low": 33,
+          "high": 40
+        },
+        {
+          "issue": 14,
+          "label": "30 Oct",
+          "low": -12,
+          "high": -5
+        },
+        {
+          "issue": 15,
+          "label": "6 Nov",
+          "low": 0,
+          "high": 22
+        },
+        {
+          "issue": 16,
+          "label": "13 Nov",
+          "low": -60,
+          "high": 5
+        },
+        {
+          "issue": 17,
+          "label": "20 Nov",
+          "low": -15,
+          "high": -14
+        },
+        {
+          "issue": 18,
+          "label": "27 Nov",
+          "low": -46,
+          "high": -23
+        },
+        {
+          "issue": 19,
+          "label": "4 Dec",
+          "low": -2,
+          "high": 25
+        },
+        {
+          "issue": 20,
+          "label": "11 Dec",
+          "low": -20,
+          "high": -7
+        },
+        {
+          "issue": 21,
+          "label": "18 Dec",
+          "low": -7,
+          "high": 10
+        }
+      ],
+      "incidentsNote": "Attacks now cover loading, bunkering, transit and transfer. Ships stopped or alongside another ship were hit at Basra and Fujairah, and Iran has named STS as a target.",
+      "claimsTitle": "Claims and unconfirmed reports",
+      "incidents": [
+        {
+          "status": "confirmed",
+          "vessel": "Diamond Shine and Navig8 Prestige JKB",
+          "date": "17 Dec",
+          "location": "Strait of Hormuz",
+          "outcome": "Fires on both (Liberia and Singapore flags); crews safe; no pollution.",
+          "source": "UKMTO / Euronews"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Lilac (tanker, Dominica)",
+          "date": "16 Dec",
+          "location": "33 nm NE of Djibouti",
+          "outcome": "Sank; 19 rescued; 4–7 missing.",
+          "source": "UKMTO / Djibouti"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Ocean Loyalty, Plata Singapore, Mooni",
+          "date": "16 Dec",
+          "location": "Off Fujairah, near the STS area",
+          "outcome": "Drone strike; fire on Ocean Loyalty; one seafarer injured.",
+          "source": "Marisks / Euronews"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Mulberry (tanker)",
+          "date": "16 Dec",
+          "location": "~96 nm E of Ras al-Khafji",
+          "outcome": "Engine-room fire; three crew missing.",
+          "source": "UKMTO / Al Jazeera"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Two tankers, not named",
+          "date": "16 Dec",
+          "location": "~7–8 km W of Basra port",
+          "outcome": "Drone hits; one fire; crews evacuated unhurt.",
+          "source": "Iraq Security Media Cell"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Pure Point (tanker)",
+          "date": "15 Dec",
+          "location": "Near Basra oil port",
+          "outcome": "Drone hit while bunkering; minor damage; crew safe.",
+          "source": "Iraqi officials (Reuters)"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "12 Dec",
+          "location": "~15 nm NE of Khasab",
+          "outcome": "Hit; reported after Issue 020's cut-off.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "claim",
+          "vessel": "13 tankers",
+          "date": "13 & 16–17 Dec",
+          "location": "Strait and STS areas",
+          "outcome": "IRGC Navy claims mines and explosions; unverified. CENTCOM denies mine hits.",
+          "source": "IRGC Navy"
+        },
+        {
+          "status": "claim",
+          "vessel": "Jeddah port and East-West pipeline",
+          "date": "12 Dec",
+          "location": "Saudi Arabia",
+          "outcome": "Houthi attack claims; unverified.",
+          "source": "Houthis"
+        }
+      ],
+      "hormuz": [
+        {
+          "value": "11+",
+          "label": "Ships reported hit this week, against 6 last week",
+          "source": "DDS count, UKMTO"
+        },
+        {
+          "value": "66",
+          "label": "Vessels hit since early October; 2 killed, 26 injured",
+          "source": "IMO, to 13 Dec"
+        },
+        {
+          "value": "4,500+",
+          "label": "Ships escorted since the summer",
+          "source": "CENTCOM"
+        },
+        {
+          "value": "7.5m b/d",
+          "label": "Crude through Hormuz, against 13.5m pre-war",
+          "source": "Kpler, week to 12 Dec"
+        }
+      ],
+      "riskAdvice": "Attacks now reach every stage of the Gulf supply chain, from Basra to Djibouti, and Iran says it will police STS. Plan security, holding ground and a quick break-away into every STS job, screen insurance and port-call history as well as ownership, and follow the latest UKMTO and JMIC advisories.",
+      "freight": [
+        {
+          "market": "VLCC",
+          "score": 3,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Gulf–China correction; shuttle fleet oversupplied."
+        },
+        {
+          "market": "Suezmax",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Firm in the Atlantic; Red Sea risk rising."
+        },
+        {
+          "market": "Aframax",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Strong US Gulf loadings."
+        },
+        {
+          "market": "LR2",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Gulf product exports continue."
+        },
+        {
+          "market": "LR1",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Firm alongside LR2."
+        },
+        {
+          "market": "MR Pacific",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Regional rates softer; tight Japanese fuel supply."
+        },
+        {
+          "market": "MR Atlantic",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Russian refinery losses."
+        },
+        {
+          "market": "LPG",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Gulf exports exposed to attacks at loading ports."
+        },
+        {
+          "market": "LNG",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Hormuz threat level; Muar LNG terminal plans."
+        }
+      ],
+      "freightSignal": "All scores hold this week. The attacks raised risk and costs more than they changed demand for ships; DDS will move scores when rates confirm a direction.",
+      "outlookPeriod": "19 to 25 December 2026",
+      "outlook": [
+        {
+          "market": "Crude oil",
+          "base": "Brent (Feb) US$84–95.",
+          "up": "More attacks on loading ports or STS hubs.",
+          "down": "Attacks pause; 2027 surplus dominates."
+        },
+        {
+          "market": "Crude tankers",
+          "base": "VLCC 3/5; Aframax firm.",
+          "up": "Ships wait or detour, tying up tonnage.",
+          "down": "Shuttle fleet surplus deepens."
+        },
+        {
+          "market": "Product tankers",
+          "base": "Long-haul firm; Asia steady.",
+          "up": "Further Russian refinery outages.",
+          "down": "US product stocks rebuild."
+        },
+        {
+          "market": "Bunkers",
+          "base": "Singapore VLSFO US$750–820; lead times 12–20 days.",
+          "up": "Prices follow any oil spike.",
+          "down": "Forward curve's easing arrives sooner."
+        },
+        {
+          "market": "Southeast Asia",
+          "base": "Singapore steady; Port Klang tight.",
+          "up": "Holiday-season supply gaps.",
+          "down": "Port Klang supply improves."
+        }
+      ],
+      "watch": [
+        "Whether Iran acts on its warning to police STS transfers, and further attacks at Basra, Fujairah and in the strait.",
+        "Houthi activity around Bab el-Mandeb and against Saudi export routes after the Lilac sinking.",
+        "How Iran enforces its ban on ships that call at Israeli ports, from 1 January 2027.",
+        "Formal EU adoption of the 22nd package, and insurers' response to the Russian-insured tanker ban.",
+        "Singapore lead times and Port Klang availability over the Christmas and New Year period."
+      ],
+      "sources": "Integr8 Fuels, ENGINE, Reuters, Bloomberg, UKMTO, Al Jazeera, Euronews, Gulf News, Marisks, Vanguard, IRGC, Tasnim, CENTCOM, Marine Insight, Manifold Times, Steptoe, Kpler, IMO, EIA and DDS Marine market intelligence."
+    },
+    "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-021.pdf",
+    "published": true
   }
 ]
