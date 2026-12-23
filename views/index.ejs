@@ -22,12 +22,12 @@
   <section class="relative min-h-[100svh] flex flex-col overflow-hidden bg-navy-deep">
     <!-- Background: instant-paint photo, video loop fades in once loaded -->
     <div class="absolute inset-0 overflow-hidden">
-      <img src="/assets/hero-ship.jpg" alt="Tanker underway at golden hour"
+      <img <%- img('/assets/hero-ship.jpg', heroSizes) %> alt="Tanker underway at golden hour"
         class="photo-crisp w-full h-full object-cover object-[62%_center] lg:object-center" id="hero-parallax" fetchpriority="high" decoding="async"
         style="animation: hero-kenburns 26s ease-in-out infinite alternate;" />
       <video id="hero-video" class="absolute inset-0 w-full h-full object-cover object-[62%_center] lg:object-center opacity-0"
         style="transition: opacity 1.1s ease;" muted loop playsinline preload="none"
-        poster="/assets/hero-ship.jpg" aria-hidden="true">
+        aria-hidden="true">
         <source data-src="/assets/video/hero-loop.mp4" type="video/mp4" />
       </video>
       <!-- Phones: an even dark veil, heavier where the text and proof bar sit.
@@ -146,11 +146,11 @@
 
       <div class="grid grid-cols-2 md:grid-cols-4 mt-10 border-t border-l border-white/10">
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums"><span class="count-up" data-target="2020">0</span></div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums"><span class="count-up" data-target="2020">2020</span></div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Founded</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="200">0</span>+</div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="200">200</span>+</div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Successful STS Operations</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
@@ -166,15 +166,15 @@
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Accidents</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="6">0</span></div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="6">6</span></div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Vessels Chartered</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums"><span class="count-up" data-target="10">0</span>+</div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-ivory tabular-nums"><span class="count-up" data-target="10">10</span>+</div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Strategic Partners</div>
         </div>
         <div class="reveal p-6 border-r border-b border-white/10">
-          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="7">0</span></div>
+          <div class="font-heading text-4xl md:text-5xl font-extrabold text-gold tabular-nums"><span class="count-up" data-target="7">7</span></div>
           <div class="font-heading mt-2 text-xs uppercase tracking-[0.1em] text-ivory/50 font-bold">Offices</div>
         </div>
       </div>
@@ -193,7 +193,7 @@
   <section class="py-16 md:py-20">
     <div class="container mx-auto px-4 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
       <div class="reveal reveal-left relative">
-        <img src="/assets/port-sunset.jpg" alt="Port operations at sunset" loading="lazy" decoding="async"
+        <img <%- img('/assets/port-sunset.jpg', '(max-width: 1023px) 92vw, 640px') %> alt="Port operations at sunset" loading="lazy" decoding="async"
           class="rounded-md w-full aspect-[4/5] object-cover" />
         <div class="absolute -bottom-5 -right-5 hidden md:block bg-navy text-white rounded-md p-5">
           <p class="font-heading text-2xl font-extrabold">2020</p>
@@ -273,7 +273,7 @@
                     in Full Services List &rarr;</a>
                 </div>
                 <div class="rounded-md overflow-hidden border border-hairline min-h-[140px] md:min-h-0 aspect-[16/9] md:aspect-auto">
-                  <img src="<%= svc.img %>" alt="<%= svc.title %>" loading="lazy" decoding="async" class="w-full h-full object-cover" />
+                  <img <%- img(svc.img, '(max-width: 767px) 92vw, 640px') %> alt="<%= svc.title %>" loading="lazy" decoding="async" class="w-full h-full object-cover" />
                 </div>
               </div>
             </div>

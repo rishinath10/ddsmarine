@@ -1,0 +1,412 @@
+{
+ "/assets/blog-bimco-sts-clause-2026.jpg": {
+  "width": 1200,
+  "height": 630,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-bimco-sts-clause-2026-480.webp?v=7294ab84"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-bimco-sts-clause-2026-800.webp?v=8c331154"
+   },
+   {
+    "w": 1200,
+    "src": "/assets/opt/blog-bimco-sts-clause-2026-1200.webp?v=dec79b51"
+   }
+  ]
+ },
+ "/assets/blog-fott-terminal-2.jpg": {
+  "width": 1280,
+  "height": 959,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-fott-terminal-2-480.webp?v=96d29cfb"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-fott-terminal-2-800.webp?v=38256bc1"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/blog-fott-terminal-2-1280.webp?v=989d4f57"
+   }
+  ]
+ },
+ "/assets/blog-fott-terminal-operations.jpg": {
+  "width": 1280,
+  "height": 959,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-fott-terminal-operations-480.webp?v=2297911f"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-fott-terminal-operations-800.webp?v=8f9eb024"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/blog-fott-terminal-operations-1280.webp?v=5520840f"
+   }
+  ]
+ },
+ "/assets/blog-hormuz-supertanker-mine.jpg": {
+  "width": 1200,
+  "height": 1200,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-hormuz-supertanker-mine-480.webp?v=7f573d92"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-hormuz-supertanker-mine-800.webp?v=fadc2088"
+   },
+   {
+    "w": 1200,
+    "src": "/assets/opt/blog-hormuz-supertanker-mine-1200.webp?v=2a89f880"
+   }
+  ]
+ },
+ "/assets/blog-huge-kumano-1.jpg": {
+  "width": 1080,
+  "height": 810,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-huge-kumano-1-480.webp?v=6e7246e6"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-huge-kumano-1-800.webp?v=ea29d7a8"
+   },
+   {
+    "w": 1080,
+    "src": "/assets/opt/blog-huge-kumano-1-1080.webp?v=0dc662f2"
+   }
+  ]
+ },
+ "/assets/blog-huge-kumano-2.jpg": {
+  "width": 1080,
+  "height": 810,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-huge-kumano-2-480.webp?v=069b514b"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-huge-kumano-2-800.webp?v=88d159ad"
+   },
+   {
+    "w": 1080,
+    "src": "/assets/opt/blog-huge-kumano-2-1080.webp?v=25b2ace8"
+   }
+  ]
+ },
+ "/assets/blog-huge-kumano-3.jpg": {
+  "width": 810,
+  "height": 990,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-huge-kumano-3-480.webp?v=81512333"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-huge-kumano-3-800.webp?v=145646e2"
+   },
+   {
+    "w": 810,
+    "src": "/assets/opt/blog-huge-kumano-3-810.webp?v=44137bf9"
+   }
+  ]
+ },
+ "/assets/blog-huge-kumano-4.jpg": {
+  "width": 810,
+  "height": 990,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-huge-kumano-4-480.webp?v=a32648b8"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-huge-kumano-4-800.webp?v=f55009b6"
+   },
+   {
+    "w": 810,
+    "src": "/assets/opt/blog-huge-kumano-4-810.webp?v=a19daa9b"
+   }
+  ]
+ },
+ "/assets/blog-huge-kumano-5.jpg": {
+  "width": 810,
+  "height": 990,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-huge-kumano-5-480.webp?v=094552c0"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-huge-kumano-5-800.webp?v=603d7de9"
+   },
+   {
+    "w": 810,
+    "src": "/assets/opt/blog-huge-kumano-5-810.webp?v=a16334c3"
+   }
+  ]
+ },
+ "/assets/blog-lng-carrier-fire-khasab-2026-12.jpg": {
+  "width": 1600,
+  "height": 1067,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-lng-carrier-fire-khasab-2026-12-480.webp?v=d19c470d"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-lng-carrier-fire-khasab-2026-12-800.webp?v=e49062dd"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/blog-lng-carrier-fire-khasab-2026-12-1280.webp?v=bd8024fb"
+   },
+   {
+    "w": 1600,
+    "src": "/assets/opt/blog-lng-carrier-fire-khasab-2026-12-1600.webp?v=1d589bed"
+   }
+  ]
+ },
+ "/assets/blog-transpetro-underway-sts.jpg": {
+  "width": 1200,
+  "height": 1500,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/blog-transpetro-underway-sts-480.webp?v=6dab9001"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/blog-transpetro-underway-sts-800.webp?v=47f0c23e"
+   },
+   {
+    "w": 1200,
+    "src": "/assets/opt/blog-transpetro-underway-sts-1200.webp?v=e32a480c"
+   }
+  ]
+ },
+ "/assets/dds-logo-transparent.png": {
+  "width": 1593,
+  "height": 1639,
+  "variants": [
+   {
+    "w": 96,
+    "src": "/assets/opt/dds-logo-transparent-96.webp?v=46f3cf60"
+   },
+   {
+    "w": 192,
+    "src": "/assets/opt/dds-logo-transparent-192.webp?v=2c1cba61"
+   },
+   {
+    "w": 390,
+    "src": "/assets/opt/dds-logo-transparent-390.webp?v=d57a95ab"
+   }
+  ]
+ },
+ "/assets/hero-ship.jpg": {
+  "width": 1920,
+  "height": 1080,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/hero-ship-480.webp?v=6d17ba1c"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/hero-ship-800.webp?v=0fdf325f"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/hero-ship-1280.webp?v=d01aa276"
+   },
+   {
+    "w": 1600,
+    "src": "/assets/opt/hero-ship-1600.webp?v=7eafc9fc"
+   },
+   {
+    "w": 1920,
+    "src": "/assets/opt/hero-ship-1920.webp?v=c92dc7cd"
+   }
+  ]
+ },
+ "/assets/linkedin-logo.png": {
+  "width": 960,
+  "height": 960,
+  "variants": [
+   {
+    "w": 144,
+    "src": "/assets/opt/linkedin-logo-144.webp?v=eb1dc973"
+   }
+  ]
+ },
+ "/assets/offshore-rig.jpg": {
+  "width": 1600,
+  "height": 1066,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/offshore-rig-480.webp?v=491e488f"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/offshore-rig-800.webp?v=a4dfd677"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/offshore-rig-1280.webp?v=19fd1470"
+   },
+   {
+    "w": 1600,
+    "src": "/assets/opt/offshore-rig-1600.webp?v=5ca0af5b"
+   }
+  ]
+ },
+ "/assets/port-sunset.jpg": {
+  "width": 1600,
+  "height": 1066,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/port-sunset-480.webp?v=2e13bcf7"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/port-sunset-800.webp?v=ed62914c"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/port-sunset-1280.webp?v=2c730d15"
+   },
+   {
+    "w": 1600,
+    "src": "/assets/opt/port-sunset-1600.webp?v=75f43087"
+   }
+  ]
+ },
+ "/assets/project-img1.jpg": {
+  "width": 1024,
+  "height": 768,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/project-img1-480.webp?v=0848e7b8"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/project-img1-800.webp?v=b8ae048c"
+   },
+   {
+    "w": 1024,
+    "src": "/assets/opt/project-img1-1024.webp?v=a59ef177"
+   }
+  ]
+ },
+ "/assets/project-img2.png": {
+  "width": 768,
+  "height": 1024,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/project-img2-480.webp?v=73179296"
+   },
+   {
+    "w": 768,
+    "src": "/assets/opt/project-img2-768.webp?v=b0c5d508"
+   }
+  ]
+ },
+ "/assets/project-img3.png": {
+  "width": 575,
+  "height": 1024,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/project-img3-480.webp?v=9907cbc6"
+   },
+   {
+    "w": 575,
+    "src": "/assets/opt/project-img3-575.webp?v=94678f76"
+   }
+  ]
+ },
+ "/assets/project-img4.jpg": {
+  "width": 575,
+  "height": 1024,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/project-img4-480.webp?v=7b4264ba"
+   },
+   {
+    "w": 575,
+    "src": "/assets/opt/project-img4-575.webp?v=db7c05a6"
+   }
+  ]
+ },
+ "/assets/project-img5.png": {
+  "width": 1024,
+  "height": 576,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/project-img5-480.webp?v=5bfdb24a"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/project-img5-800.webp?v=1d9bd4a0"
+   },
+   {
+    "w": 1024,
+    "src": "/assets/opt/project-img5-1024.webp?v=006a1ac3"
+   }
+  ]
+ },
+ "/assets/sts-operation.jpg": {
+  "width": 1600,
+  "height": 1066,
+  "variants": [
+   {
+    "w": 480,
+    "src": "/assets/opt/sts-operation-480.webp?v=9f84f983"
+   },
+   {
+    "w": 800,
+    "src": "/assets/opt/sts-operation-800.webp?v=24eb21eb"
+   },
+   {
+    "w": 1280,
+    "src": "/assets/opt/sts-operation-1280.webp?v=395f6749"
+   },
+   {
+    "w": 1600,
+    "src": "/assets/opt/sts-operation-1600.webp?v=9635832d"
+   }
+  ]
+ },
+ "/assets/whatsapp-logo.png": {
+  "width": 1024,
+  "height": 1024,
+  "variants": [
+   {
+    "w": 144,
+    "src": "/assets/opt/whatsapp-logo-144.webp?v=df68e41b"
+   }
+  ]
+ }
+}

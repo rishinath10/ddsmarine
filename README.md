@@ -1,6 +1,6 @@
 # DDS Marine Energy Services — Static Site
 
-Plain HTML + Tailwind CSS (Play CDN) + Alpine.js. No build step required.
+Express + EJS + Alpine.js, with a compiled Tailwind stylesheet.
 
 ## Run locally
 Just open `index.html` in a browser. Or serve the folder:
@@ -28,7 +28,8 @@ Drop the folder on any static host: Netlify, Vercel, Cloudflare Pages,
 GitHub Pages, S3, or your own web server.
 
 ## Tech notes
-- **Tailwind** loaded via Play CDN (`cdn.tailwindcss.com`) — fine for production
+- **Tailwind** is compiled by `npm run build:css` into `assets/site.css` (runs on `npm start`, `npm run dev` and in the Dockerfile)
+- **Pictures**: after adding one to `assets/`, run `python3 scripts/optimize-images.py` to make its small WebP copies
   on small/medium sites. For maximum performance, swap to a built CSS file later.
 - **Alpine.js** powers the mobile menu and form submit state.
 - **Scroll reveal** handled with a tiny IntersectionObserver script (no library).

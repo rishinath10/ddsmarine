@@ -3,6 +3,7 @@ require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const fs = require('fs');
+const crypto = require('crypto');
 const bodyParser = require('body-parser');
 const compression = require('compression');
 const { marked } = require('marked');
@@ -105,7 +106,29 @@ app.use((req, res, next) => {
   next();
 });
 app.use(compression());
-app.use('/assets', express.static(path.join(__dirname, 'assets')));
+// Browser caching. Files requested with a ?v= fingerprint (the stylesheet and
+// the optimised pictures) can be kept for a year, because a changed file gets
+// a new address. Other pictures are kept for a week, PDFs for an hour.
+app.use('/assets', express.static(path.join(__dirname, 'assets'), {
+  setHeaders(res, filePath) {
+    if (res.req.query.v) res.set('Cache-Control', 'public, max-age=31536000, immutable');
+    else if (/\.pdf$/i.test(filePath)) res.set('Cache-Control', 'public, max-age=3600');
+    else res.set('Cache-Control', 'public, max-age=604800');
+  }
+}));
+
+// One address per page: /about/, /About and /about.html all go to /about
+// with a permanent redirect. Leading slashes are collapsed so a crafted
+// "//other-site" path can never redirect visitors away from this site.
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+  let clean = req.path.replace(/^[\/\\]+/, '/').toLowerCase().replace(/\.html$/, '');
+  if (clean === '/index') clean = '/';
+  if (clean.length > 1) clean = clean.replace(/\/+$/, '') || '/';
+  if (clean === req.path) return next();
+  const query = req.originalUrl.indexOf('?');
+  res.redirect(301, clean + (query === -1 ? '' : req.originalUrl.slice(query)));
+});
 // Behind Dokploy's Traefik proxy (one hop): use X-Forwarded-For so each
 // visitor's real IP reaches the visitor counter, not the proxy's.
 app.set('trust proxy', 1);
@@ -124,6 +147,75 @@ const GA_MEASUREMENT_ID = 'G-RGTB72YLP8';
 const LINKEDIN_PARTNER_ID = process.env.LINKEDIN_PARTNER_ID || '10541924';
 app.locals.analytics = { gaId: GA_MEASUREMENT_ID, linkedinPartnerId: LINKEDIN_PARTNER_ID, host: 'www.ddsmarine.com' };
 const ORG_ID = SITE_URL + '/#organization';
+const FOUNDER_ID = SITE_URL + '/team#capt-dinesh';
+
+// Fingerprint of the built stylesheet, so browsers fetch it again only when
+// it changes. `npm run build:css` creates the file.
+app.locals.cssVersion = (() => {
+  try {
+    return crypto.createHash('md5').update(fs.readFileSync(path.join(__dirname, 'assets/site.css'))).digest('hex').slice(0, 8);
+  } catch (err) {
+    console.error('assets/site.css is missing: run "npm run build:css"');
+    return '0';
+  }
+})();
+
+// img(src, sizes): the src/srcset/size attributes for a picture, using the
+// small WebP copies made by scripts/optimize-images.py. A picture without
+// copies is served as it is, so new uploads work straight away.
+let imageManifest = {};
+try {
+  imageManifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'assets/opt/manifest.json'), 'utf-8'));
+} catch (err) {
+  console.error('Error loading image manifest:', err.message);
+}
+app.locals.img = function (src, sizes = '100vw') {
+  const entry = imageManifest[src];
+  if (!entry) return `src="${escapeHtml(src)}"`;
+  const variants = entry.variants;
+  const middle = variants.find((v) => v.w >= 1280) || variants[variants.length - 1];
+  return `src="${middle.src}" srcset="${variants.map((v) => `${v.src} ${v.w}w`).join(', ')}" sizes="${sizes}" width="${entry.width}" height="${entry.height}"`;
+};
+// Full-width banner photos: on a phone the picture is cropped to a tall
+// strip, so it has to be larger than the screen is wide.
+app.locals.heroSizes = '(max-width: 1023px) 90vh, 100vw';
+
+// ---------- Structured data ----------
+const FOUNDER = {
+  '@type': 'Person',
+  '@id': FOUNDER_ID,
+  name: 'Capt. Dinesh Naidu KC',
+  alternateName: ['Capt. Dineshnaidu Kalaichelvan', 'Capt. Dinesh'],
+  jobTitle: 'Founder & Chairman',
+  url: FOUNDER_ID,
+  worksFor: { '@id': ORG_ID }
+};
+
+// Blog bylines are either Capt. Dinesh or the intelligence desk (a team, so
+// an Organization rather than a Person).
+function authorSchema(name) {
+  if (/dinesh/i.test(name || '')) return FOUNDER;
+  if (/desk|team|dds marine/i.test(name || '')) return { '@type': 'Organization', name, url: SITE_URL + '/intelligence', parentOrganization: { '@id': ORG_ID } };
+  return { '@type': 'Person', name };
+}
+app.locals.authorIsFounder = (name) => /dinesh/i.test(name || '');
+
+const PAGE_NAMES = {
+  about: 'About', services: 'Services', partners: 'Partners', projects: 'Projects', team: 'Team', contact: 'Contact',
+  faq: 'FAQ', privacy: 'Privacy & Cookies', careers: 'Careers', blog: 'Blog', dashboard: 'Dashboard', intelligence: 'Intelligence'
+};
+// Home > Section > Page, for every page below the homepage.
+app.locals.breadcrumbSchema = function (pagePath, leafName) {
+  const parts = String(pagePath || '/').split('/').filter(Boolean);
+  if (!parts.length || !PAGE_NAMES[parts[0]]) return '';
+  const crumbs = [{ name: 'Home', url: SITE_URL + '/' }, { name: PAGE_NAMES[parts[0]], url: SITE_URL + '/' + parts[0] }];
+  if (parts[1]) crumbs.push({ name: leafName, url: SITE_URL + '/' + parts[0] + '/' + parts[1] });
+  return ldJson({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url }))
+  });
+};
 
 // Serialises a schema.org object for a <script type="application/ld+json">
 // block. "<" is escaped so HTML inside values (job descriptions, etc.) can
@@ -239,6 +331,17 @@ function loadAllCareers() {
     return JSON.parse(data).sort((a, b) => new Date(b.date) - new Date(a.date));
   } catch (err) {
     console.error('Error loading all careers:', err.message);
+    return [];
+  }
+}
+
+// Helper: load the service list shown on /services (also used for its
+// structured data). "icon" is inline SVG.
+function loadServices() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(__dirname, 'services.json'), 'utf-8'));
+  } catch (err) {
+    console.error('Error loading services:', err.message);
     return [];
   }
 }
@@ -456,6 +559,16 @@ app.get('/', (req, res) => {
         title: 'DDS Marine Energy Services | Marine Operations Malaysia',
         description: 'DDS Marine provides STS operations, pilotage, bunkering, chartering and marine advisory from Penang across the Straits of Malacca.',
         path: '/',
+        articleSchema: ldJson({
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            '@id': SITE_URL + '/#website',
+            url: SITE_URL + '/',
+            name: 'DDS Marine Energy Services',
+            alternateName: 'DDS Marine',
+            inLanguage: 'en',
+            publisher: { '@id': ORG_ID }
+        }),
         blogPosts: blogPosts,
         faqs: faqs,
         latestIssue: intelligenceIssues[0] || null,
@@ -502,7 +615,28 @@ app.get('/about', (req, res) => {
 });
 
 app.get('/services', (req, res) => {
-    res.render('services', { 
+    const services = loadServices();
+    const servicesSchema = ldJson({
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'DDS Marine services',
+        numberOfItems: services.length,
+        itemListElement: services.map((s, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            item: {
+                '@type': 'Service',
+                '@id': SITE_URL + '/services#' + s.id,
+                url: SITE_URL + '/services#' + s.id,
+                name: s.title,
+                description: s.summary + ' ' + s.detail,
+                provider: { '@id': ORG_ID }
+            }
+        }))
+    });
+    res.render('services', {
+        services: services,
+        articleSchema: servicesSchema,
         title: 'Services | DDS Marine Operations & Advisory',
         description: 'Comprehensive marine solutions including Ship-to-Ship (STS) transfers, deep-draft pilotage, mooring master services, and POAC services.',
         path: '/services',
@@ -530,7 +664,8 @@ app.get('/team', (req, res) => {
     res.render('team', { 
         title: 'Team | Capt. Dinesh & DDS Marine Leadership',
         description: 'Meet the experienced leadership team behind DDS Marine, led by Managing Director Capt. Dinesh.',
-        path: '/team'
+        path: '/team',
+        articleSchema: ldJson({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: SITE_URL + '/team', mainEntity: FOUNDER })
     });
 });
 
@@ -592,7 +727,7 @@ app.get('/blog/:slug', (req, res) => {
         image: [postImage],
         datePublished: post.date,
         dateModified: post.date,
-        author: { '@type': 'Person', name: post.author },
+        author: authorSchema(post.author),
         publisher: { '@id': ORG_ID },
         mainEntityOfPage: { '@type': 'WebPage', '@id': SITE_URL + '/blog/' + post.slug },
         keywords: (post.tags || []).join(', ')
@@ -604,6 +739,9 @@ app.get('/blog/:slug', (req, res) => {
         // and share previews; the excerpt still drives the blog cards.
         description: metaDescription(post.description || post.excerpt),
         path: '/blog/' + post.slug,
+        crumbName: post.title,
+        // Drafts can be previewed by link but must stay out of search.
+        noindex: !post.published,
         ogType: 'article',
         ogTitle: post.title,
         ogImageAlt: post.ogImageAlt || post.title,
@@ -676,6 +814,8 @@ app.get('/careers/:slug', (req, res) => {
         title: posting.title + ' | Careers | DDS Marine',
         description: metaDescription(posting.excerpt),
         path: '/careers/' + posting.slug,
+        crumbName: posting.title,
+        noindex: !posting.published,
         ogImage: SITE_URL + '/assets/offshore-rig.jpg',
         articleSchema: ldJson(jobSchema),
         postings: [],
@@ -698,6 +838,18 @@ app.get('/dashboard', (req, res) => {
         title: 'Maritime Risk & Market Dashboard | DDS Marine',
         description: 'Weekly dashboard of Hormuz and Gulf incidents, Brent and WTI, Singapore and Fujairah bunker prices, tanker freight sentiment and the seven-day outlook.',
         path: '/dashboard',
+        articleSchema: ldJson({
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            '@id': SITE_URL + '/dashboard',
+            url: SITE_URL + '/dashboard',
+            name: 'Maritime Risk & Market Dashboard',
+            description: (dashboard.dash && dashboard.dash.summary) || dashboard.issue.excerpt,
+            dateModified: dashboard.issue.date,
+            about: ['Strait of Hormuz shipping risk', 'Brent and WTI crude oil prices', 'Singapore and Fujairah bunker prices', 'Tanker freight market'],
+            isBasedOn: SITE_URL + '/intelligence/' + dashboard.issue.slug,
+            publisher: { '@id': ORG_ID }
+        }),
         dashboard: dashboard
     });
 });
@@ -747,16 +899,22 @@ app.get('/intelligence/:slug', (req, res) => {
         image: [ogImageUrl],
         datePublished: issue.date,
         dateModified: issue.date,
-        author: { '@type': 'Person', name: 'Capt. Dinesh Naidu KC', jobTitle: 'Founder & Chairman, DDS Marine Group' },
+        author: FOUNDER,
         publisher: { '@id': ORG_ID },
         mainEntityOfPage: { '@type': 'WebPage', '@id': SITE_URL + '/intelligence/' + issue.slug },
-        articleSection: (issue.highlights || []).slice(0, 6)
+        articleSection: 'Maritime Intelligence',
+        keywords: 'Strait of Hormuz, tanker market, bunker prices, Singapore, Fujairah, ship-to-ship transfer, sanctions, maritime risk',
+        isAccessibleForFree: true
     });
 
     res.render('intelligence', {
         title: pageTitle,
         description: metaDescription(issue.excerpt),
         path: '/intelligence/' + issue.slug,
+        crumbName: `Issue ${issueNo}: ${issue.headline || issue.title}`,
+        ogType: 'article',
+        articlePublished: issue.date,
+        noindex: !issue.published,
         ogImage: ogImageUrl,
         articleSchema: articleSchema,
         issues: [],

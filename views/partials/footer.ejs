@@ -1,7 +1,7 @@
 <footer class="bg-cream-gradient border-t border-slate-200">
     <div class="container mx-auto px-4 lg:px-8 py-16 grid gap-12 md:grid-cols-2 lg:grid-cols-4">
       <div class="space-y-4">
-        <img src="/assets/dds-logo-transparent.png" alt="DDS Marine" class="h-16 w-auto" width="64" height="64" />
+        <img src="/assets/opt/dds-logo-transparent-192.webp" loading="lazy" alt="DDS Marine" class="h-16 w-auto" width="64" height="64" />
         <p class="text-sm text-slate-600 leading-relaxed">DDS Marine Energy Services Sdn. Bhd. (1552670-D)</p>
         <p class="text-sm font-heading italic text-gold-dark">"Fueling Global Trade, Connecting Continents"</p>
       </div>
@@ -93,10 +93,9 @@
           preloader.classList.add('preloader-hidden');
           setTimeout(() => preloader.remove(), 700);
         };
-        window.addEventListener('load', hidePreloader, { once: true });
-        if (document.readyState === 'complete') {
-          hidePreloader();
-        }
+        // The page is readable once its HTML and stylesheet are in, so the
+        // intro does not wait for photos and trackers to finish loading.
+        document.addEventListener('DOMContentLoaded', hidePreloader, { once: true });
         setTimeout(hidePreloader, 2400);
 
         // Hero background video: only starts fetching after the page has
@@ -106,6 +105,9 @@
           const video = document.getElementById('hero-video');
           if (!video) return;
           if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+          // Phones keep the still photo: the clip is 2.5MB and sits behind
+          // a dark veil there.
+          if (!window.matchMedia('(min-width: 1024px)').matches) return;
           const conn = navigator.connection || navigator.webkitConnection;
           if (conn && (conn.saveData || /^(slow-2g|2g)$/.test(conn.effectiveType))) return;
 
@@ -197,7 +199,9 @@
               });
             }, { threshold: 0.1 });
 
-            countUpElements.forEach(el => countUpObserver.observe(el));
+            // The real figure is in the HTML (for search engines and AI
+            // crawlers); it is set to 0 here only for the animation.
+            countUpElements.forEach(el => { el.textContent = '0'; countUpObserver.observe(el); });
           } else {
             countUpElements.forEach(el => {
               el.textContent = el.getAttribute('data-target');
@@ -264,7 +268,7 @@
         class="flex items-center gap-3 group">
         <span
           class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-navy shadow-elegant opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300">WhatsApp</span>
-        <img src="/assets/whatsapp-logo.png" alt="WhatsApp"
+        <img src="/assets/opt/whatsapp-logo-144.webp" width="48" height="48" loading="lazy" alt="WhatsApp"
           class="h-12 w-12 rounded-full shadow-elegant hover:scale-110 transition-transform object-cover" />
       </a>
 
@@ -273,7 +277,7 @@
         class="flex items-center gap-3 group">
         <span
           class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-xs font-semibold text-navy shadow-elegant opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300">LinkedIn</span>
-        <img src="/assets/linkedin-logo.png" alt="LinkedIn"
+        <img src="/assets/opt/linkedin-logo-144.webp" width="48" height="48" loading="lazy" alt="LinkedIn"
           class="h-12 w-12 rounded-full shadow-elegant hover:scale-110 transition-transform object-cover" />
       </a>
 

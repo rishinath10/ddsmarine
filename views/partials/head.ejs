@@ -38,12 +38,12 @@
   <meta name="twitter:description" content="<%= locals.description || 'DDS Marine provides STS operations, pilotage, bunkering, chartering and marine advisory from Penang across the Straits of Malacca.' %>" />
   <meta name="twitter:image" content="<%= locals.ogImage || 'https://www.ddsmarine.com/assets/hero-ship.jpg' %>" />
   <%- include('analytics-head') %>
-  <link rel="icon" type="image/png" href="/assets/dds-logo-transparent.png" />
-  <link rel="apple-touch-icon" href="/assets/dds-logo-transparent.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "LocalBusiness"],
     "@id": "https://www.ddsmarine.com/#organization",
     "name": "DDS Marine Energy Services",
     "legalName": "DDS Marine Energy Services Sdn. Bhd.",
@@ -60,6 +60,18 @@
       "addressLocality": "Pulau Pinang",
       "addressCountry": "MY"
     },
+    "identifier": { "@type": "PropertyValue", "name": "Malaysian company registration number", "value": "1552670-D" },
+    "founder": { "@type": "Person", "@id": "https://www.ddsmarine.com/team#capt-dinesh", "name": "Capt. Dinesh Naidu KC", "url": "https://www.ddsmarine.com/team#capt-dinesh" },
+    "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "telephone": "+60165063003", "email": "info@ddsmarine.com", "url": "https://www.ddsmarine.com/contact" },
+    "location": [
+      { "@type": "Place", "name": "DDS Marine Penang (headquarters)", "address": { "@type": "PostalAddress", "addressLocality": "Penang", "addressCountry": "MY" } },
+      { "@type": "Place", "name": "DDS Marine Kuala Lumpur", "address": { "@type": "PostalAddress", "addressLocality": "Kuala Lumpur", "addressCountry": "MY" } },
+      { "@type": "Place", "name": "DDS Marine Muar", "address": { "@type": "PostalAddress", "addressLocality": "Muar", "addressCountry": "MY" } },
+      { "@type": "Place", "name": "DDS Marine Singapore", "address": { "@type": "PostalAddress", "addressLocality": "Singapore", "addressCountry": "SG" } },
+      { "@type": "Place", "name": "DDS Marine Hong Kong", "address": { "@type": "PostalAddress", "addressLocality": "Hong Kong", "addressCountry": "HK" } },
+      { "@type": "Place", "name": "DDS Marine India", "address": { "@type": "PostalAddress", "addressCountry": "IN" } },
+      { "@type": "Place", "name": "DDS Marine Dubai", "address": { "@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE" } }
+    ],
     "telephone": "+60165063003",
     "email": "info@ddsmarine.com",
     "sameAs": [
@@ -73,49 +85,14 @@
   <% if (locals.articleSchema) { %>
   <script type="application/ld+json"><%- articleSchema %></script>
   <% } %>
+  <% var crumbs = locals.noindex ? '' : breadcrumbSchema(locals.path, locals.crumbName || title); if (crumbs) { %>
+  <script type="application/ld+json"><%- crumbs %></script>
+  <% } %>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
     rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            heading: ['Jost', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            body: ['"EB Garamond"', 'Georgia', 'serif'],
-            bebas: ['"Bebas Neue"', 'sans-serif'],
-          },
-          colors: {
-            gold: { DEFAULT: '#C8973F', light: '#DFC48A', dark: '#A87A2E' },
-            navy: { DEFAULT: '#0E2240', deep: '#081527' },
-            ivory: '#F7F3EA',
-            hairline: '#D9C48F',
-            ink: '#1C2B3A',
-          },
-          boxShadow: {
-            gold: '0 12px 40px -12px rgba(201,162,75,0.45)',
-            elegant: '0 20px 50px -20px rgba(11,20,34,0.25)',
-          },
-          backgroundImage: {
-            'gold-gradient': 'linear-gradient(135deg,#B8862F 0%,#C9A24B 35%,#E8D58A 65%,#B8862F 100%)',
-            'navy-gradient': 'linear-gradient(180deg,#1B2A45 0%,#0E1A2D 100%)',
-            'cream-gradient': 'linear-gradient(135deg,#FAF6ED 0%,#EFE5CE 100%)',
-          },
-          animation: {
-            'marquee': 'marquee 35s linear infinite',
-            'float': 'float 6s ease-in-out infinite',
-          },
-          keyframes: {
-            marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
-            float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-12px)' } },
-          },
-        },
-      },
-    }
-  </script>
   <!-- Pinned to matching exact versions, not a floating @3.x.x range: the
        collapse plugin and Alpine core resolving to different 3.x releases
        independently broke x-collapse's height animation site-wide
@@ -363,3 +340,5 @@
     </style>
   </noscript>
 </head>
+  <%# The site stylesheet comes after the styles above, as they rely on it. %>
+  <link rel="stylesheet" href="/assets/site.css?v=<%= cssVersion %>">
