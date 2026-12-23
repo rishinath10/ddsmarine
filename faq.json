@@ -36,7 +36,7 @@
     "items": [
       {
         "question": "Does DDS Marine provide ship-to-ship (STS) transfer services?",
-        "answer": "Yes. DDS Marine provides ship-to-ship transfer support across the Straits of Malacca, including mooring master coordination, fender and lightering support, operational coordination, documentation and certification. <a href=\"/services#sts-services\">Learn more about our STS services</a>.",
+        "answer": "Yes. DDS Marine provides ship-to-ship transfer support across the Straits of Malacca, including mooring master coordination, fender and lightering support, operational coordination, documentation and certification. <a href=\"/services/sts-services\">Learn more about our STS services</a>.",
         "featured": true
       },
       {
@@ -53,7 +53,7 @@
       },
       {
         "question": "Does DDS Marine provide mooring masters for STS operations?",
-        "answer": "Yes. DDS Marine provides mooring master services for STS, FSO and offshore operations. <a href=\"/services#mooring-master\">Learn more about our mooring master services</a>."
+        "answer": "Yes. DDS Marine provides mooring master services for STS, FSO and offshore operations. <a href=\"/services/mooring-master\">Learn more about our mooring master services</a>."
       },
       {
         "question": "What is a POAC in an STS operation?",
@@ -71,7 +71,7 @@
     "items": [
       {
         "question": "Does DDS Marine provide bunker fuel supply in Malaysia?",
-        "answer": "Yes. DDS Marine coordinates bunker fuel supply through its supplier network at designated Malaysian ports, including VLSFO, MGO and HSFO, subject to availability and applicable requirements. <a href=\"/services#bunker-fuel-supply\">Learn more about our bunker fuel supply</a>.",
+        "answer": "Yes. DDS Marine coordinates bunker fuel supply through its supplier network at designated Malaysian ports, including VLSFO, MGO and HSFO, subject to availability and applicable requirements. <a href=\"/services/bunker-fuel-supply\">Learn more about our bunker fuel supply</a>.",
         "featured": true
       },
       {
@@ -84,7 +84,7 @@
       },
       {
         "question": "Does DDS Marine provide bunker quantity and quality surveys?",
-        "answer": "Yes. DDS Marine provides independent bunker surveys covering quantity and quality verification, documentation and bunker fuel compliance checks. <a href=\"/services#bunker-survey\">Learn more about our bunker surveys</a>."
+        "answer": "Yes. DDS Marine provides independent bunker surveys covering quantity and quality verification, documentation and bunker fuel compliance checks. <a href=\"/services/bunker-survey\">Learn more about our bunker surveys</a>."
       },
       {
         "question": "Does DDS Marine provide tank cleaning and deslopping services?",
@@ -102,7 +102,7 @@
     "items": [
       {
         "question": "Does DDS Marine provide tanker chartering and shipbroking services?",
-        "answer": "Yes. DDS Marine provides ship chartering and brokerage services covering vessel sourcing, charter-party negotiations, post-fixture activities and vessel operations. <a href=\"/services#chartering-brokerage\">Explore our tanker chartering and brokerage services</a>.",
+        "answer": "Yes. DDS Marine provides ship chartering and brokerage services covering vessel sourcing, charter-party negotiations, post-fixture activities and vessel operations. <a href=\"/services/chartering-brokerage\">Explore our tanker chartering and brokerage services</a>.",
         "featured": true
       },
       {
@@ -129,7 +129,7 @@
     "items": [
       {
         "question": "Does DDS Marine provide marine advisory services?",
-        "answer": "Yes. DDS Marine provides marine advisory covering route and risk assessment, regulatory and compliance guidance, marine operations and independent third-party counsel. <a href=\"/services#marine-advisory\">Learn more about our marine advisory services</a>."
+        "answer": "Yes. DDS Marine provides marine advisory covering route and risk assessment, regulatory and compliance guidance, marine operations and independent third-party counsel. <a href=\"/services/marine-advisory\">Learn more about our marine advisory services</a>."
       },
       {
         "question": "Can DDS Marine advise on operations in the Straits of Malacca?",
@@ -151,7 +151,7 @@
     "items": [
       {
         "question": "Does DDS Marine provide deep-draft vessel pilotage?",
-        "answer": "Yes. DDS Marine provides deep-draft vessel pilotage for vessels navigating restricted waterways and approaching terminals, using licensed deep-draft pilots with relevant navigation expertise. <a href=\"/services#deep-draft-pilotage\">Learn more about our deep-draft pilotage</a>."
+        "answer": "Yes. DDS Marine provides deep-draft vessel pilotage for vessels navigating restricted waterways and approaching terminals, using licensed deep-draft pilots with relevant navigation expertise. <a href=\"/services/deep-draft-pilotage\">Learn more about our deep-draft pilotage</a>."
       },
       {
         "question": "Does DDS Marine provide vessel pre-purchase inspections?",

@@ -2,7 +2,7 @@
 // assets/site.css from the classes used in the files listed in "content".
 // The Dockerfile runs it on every deploy, so the live site is always current.
 module.exports = {
-  content: ['./views/**/*.ejs', './server.js', './blog-posts.json', './faq.json', './careers.json', './services.json', './content/**/*.md'],
+  content: ['./views/**/*.ejs', './server.js', './blog-posts.json', './faq.json', './careers.json', './services.json', './service-pages.json', './content/**/*.md'],
   theme: {
     extend: {
       fontFamily: {

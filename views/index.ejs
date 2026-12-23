@@ -228,12 +228,12 @@
       </div>
 
       <% var services = [
-        { img: '/assets/sts-operation.jpg', tag: 'STS', title: 'STS Services Provider', desc: 'Ship-to-ship transfers across the Straits of Malacca, executed with safety and precision.', points: ['Mooring master coordination', 'Fender and lightering support', 'Full documentation and certification'] },
-        { img: '/assets/port-sunset.jpg', tag: 'ADVISORY', title: 'Marine Advisory for Malacca Straits', desc: 'Strategic marine advisory across one of the world\'s busiest waterways.', points: ['Route and risk assessment', 'Regulatory and compliance guidance', 'Independent third-party counsel'] },
-        { img: '/assets/project-img1.jpg', tag: 'MOORING', title: 'Mooring Master Services', desc: 'Certified mooring masters for STS, FSO and offshore operations.', points: ['Certified mooring masters', 'FSO and offshore mooring', '24/7 operational readiness'] },
-        { img: '/assets/project-img5.png', tag: 'POAC', title: 'POAC Services', desc: 'Person-in-Overall-Command for STS and complex marine operations.', points: ['Single point of command', 'Complex multi-vessel operations', 'Safety-first coordination'] },
-        { img: '/assets/project-img2.png', tag: 'PILOTAGE', title: 'Deep Draft Vessel Pilotage', desc: 'Expert pilotage for deep-draft vessels in restricted waterways.', points: ['Licensed deep-draft pilots', 'Restricted waterway navigation', 'Terminal approach expertise'] },
-        { img: '/assets/blog-fott-terminal-2.jpg', tag: 'SURVEY', title: 'Bunker Survey', desc: 'Independent bunker quantity and quality surveys.', points: ['Quantity and quality verification', 'Independent third-party surveys', 'Bunker fuel compliance checks'] }
+        { img: '/assets/sts-operation.jpg', tag: 'STS', title: 'STS Services Provider', id: 'sts-services', desc: 'Ship-to-ship transfers across the Straits of Malacca, executed with safety and precision.', points: ['Mooring master coordination', 'Fender and lightering support', 'Full documentation and certification'] },
+        { img: '/assets/port-sunset.jpg', tag: 'ADVISORY', title: 'Marine Advisory for Malacca Straits', id: 'marine-advisory', desc: 'Strategic marine advisory across one of the world\'s busiest waterways.', points: ['Route and risk assessment', 'Regulatory and compliance guidance', 'Independent third-party counsel'] },
+        { img: '/assets/project-img1.jpg', tag: 'MOORING', title: 'Mooring Master Services', id: 'mooring-master', desc: 'Certified mooring masters for STS, FSO and offshore operations.', points: ['Certified mooring masters', 'FSO and offshore mooring', '24/7 operational readiness'] },
+        { img: '/assets/project-img5.png', tag: 'POAC', title: 'POAC Services', id: 'poac', desc: 'Person-in-Overall-Command for STS and complex marine operations.', points: ['Single point of command', 'Complex multi-vessel operations', 'Safety-first coordination'] },
+        { img: '/assets/project-img2.png', tag: 'PILOTAGE', title: 'Deep Draft Vessel Pilotage', id: 'deep-draft-pilotage', desc: 'Expert pilotage for deep-draft vessels in restricted waterways.', points: ['Licensed deep-draft pilots', 'Restricted waterway navigation', 'Terminal approach expertise'] },
+        { img: '/assets/blog-fott-terminal-2.jpg', tag: 'SURVEY', title: 'Bunker Survey', id: 'bunker-survey', desc: 'Independent bunker quantity and quality surveys.', points: ['Quantity and quality verification', 'Independent third-party surveys', 'Bunker fuel compliance checks'] }
       ]; %>
 
       <div class="mt-10 space-y-3" x-data="{ open: 0 }" x-cloak>
@@ -269,8 +269,7 @@
                       </li>
                     <% }); %>
                   </ul>
-                  <a href="/services" class="mt-6 inline-flex items-center gap-1 text-sm font-heading font-bold text-gold-dark hover:text-gold transition-colors">View
-                    in Full Services List &rarr;</a>
+                  <a href="/services/<%= svc.id %>" class="mt-6 inline-flex items-center gap-1 text-sm font-heading font-bold text-gold-dark hover:text-gold transition-colors">Read about <%= svc.title %> &rarr;</a>
                 </div>
                 <div class="rounded-md overflow-hidden border border-hairline min-h-[140px] md:min-h-0 aspect-[16/9] md:aspect-auto">
                   <img <%- img(svc.img, '(max-width: 767px) 92vw, 640px') %> alt="<%= svc.title %>" loading="lazy" decoding="async" class="w-full h-full object-cover" />

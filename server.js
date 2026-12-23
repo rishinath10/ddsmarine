@@ -335,6 +335,16 @@ function loadAllCareers() {
   }
 }
 
+// Helper: load the detailed service pages (/services/<id>)
+function loadServicePages() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(__dirname, 'service-pages.json'), 'utf-8'));
+  } catch (err) {
+    console.error('Error loading service pages:', err.message);
+    return {};
+  }
+}
+
 // Helper: load the service list shown on /services (also used for its
 // structured data). "icon" is inline SVG.
 function loadServices() {
@@ -471,6 +481,7 @@ app.get('/sitemap.xml', (req, res) => {
     { loc: '/', lastmod: latestDate([...posts, ...issues]) },
     { loc: '/about' },
     { loc: '/services' },
+    ...Object.entries(loadServicePages()).map(([id, p]) => ({ loc: '/services/' + id, lastmod: p.reviewed })),
     { loc: '/partners' },
     { loc: '/projects' },
     { loc: '/team' },
@@ -517,6 +528,10 @@ app.get('/llms.txt', (req, res) => {
     `- [Partners](${SITE_URL}/partners): industry partners and alliance network.`,
     `- [Team](${SITE_URL}/team): leadership and specialists.`,
     `- [Contact](${SITE_URL}/contact): enquiries and office locations.`,
+    '',
+    '## Service pages',
+    '',
+    ...Object.entries(loadServicePages()).map(([id, p]) => `- [${p.name}](${SITE_URL}/services/${id}): ${p.answer}`),
     '',
     '## DDS Weekly Maritime Intelligence',
     '',
@@ -616,6 +631,8 @@ app.get('/about', (req, res) => {
 
 app.get('/services', (req, res) => {
     const services = loadServices();
+    const servicePages = loadServicePages();
+    const serviceUrl = (id) => SITE_URL + (servicePages[id] ? '/services/' + id : '/services#' + id);
     const servicesSchema = ldJson({
         '@context': 'https://schema.org',
         '@type': 'ItemList',
@@ -626,8 +643,8 @@ app.get('/services', (req, res) => {
             position: i + 1,
             item: {
                 '@type': 'Service',
-                '@id': SITE_URL + '/services#' + s.id,
-                url: SITE_URL + '/services#' + s.id,
+                '@id': servicePages[s.id] ? serviceUrl(s.id) + '#service' : serviceUrl(s.id),
+                url: serviceUrl(s.id),
                 name: s.title,
                 description: s.summary + ' ' + s.detail,
                 provider: { '@id': ORG_ID }
@@ -636,11 +653,58 @@ app.get('/services', (req, res) => {
     });
     res.render('services', {
         services: services,
+        servicePages: servicePages,
         articleSchema: servicesSchema,
         title: 'Services | DDS Marine Operations & Advisory',
         description: 'Comprehensive marine solutions including Ship-to-Ship (STS) transfers, deep-draft pilotage, mooring master services, and POAC services.',
         path: '/services',
         ogImage: 'https://www.ddsmarine.com/assets/sts-operation.jpg'
+    });
+});
+
+// Individual service pages, from service-pages.json. The key is the same id
+// used in services.json; services without an entry only appear on /services.
+app.get('/services/:id', (req, res, next) => {
+    const pages = loadServicePages();
+    const page = Object.hasOwn(pages, req.params.id) ? pages[req.params.id] : null;
+    if (!page) return next();
+    const url = SITE_URL + '/services/' + req.params.id;
+    const serviceSchema = ldJson({
+        '@context': 'https://schema.org',
+        '@graph': [
+            {
+                '@type': 'Service',
+                '@id': url + '#service',
+                url: url,
+                name: page.name,
+                serviceType: page.name,
+                description: page.answer,
+                image: SITE_URL + page.image,
+                provider: { '@id': ORG_ID },
+                areaServed: ['Malaysia', 'Straits of Malacca', 'Southeast Asia']
+            },
+            {
+                '@type': 'FAQPage',
+                '@id': url + '#faq',
+                mainEntity: page.faqs.map((f) => ({
+                    '@type': 'Question',
+                    name: f.question,
+                    acceptedAnswer: { '@type': 'Answer', text: absolutiseLinks(f.answer) }
+                }))
+            }
+        ]
+    });
+    res.render('service', {
+        page: page,
+        related: page.related.filter((id) => pages[id]).map((id) => ({ id: id, name: pages[id].name })),
+        reviewedLabel: new Date(page.reviewed).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }),
+        title: page.title,
+        description: page.description,
+        path: '/services/' + req.params.id,
+        crumbName: page.name,
+        articleSchema: serviceSchema,
+        ogImage: SITE_URL + page.image,
+        ogImageAlt: page.imageAlt
     });
 });
 

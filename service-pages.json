@@ -1,0 +1,760 @@
+{
+  "sts-services": {
+    "h1": "Ship-to-Ship (STS) Transfer Services in Malaysia and the Straits of Malacca",
+    "name": "STS Services",
+    "title": "Ship-to-Ship (STS) Transfer Services Malaysia | DDS Marine",
+    "description": "STS transfer services for crude, products and LPG in Malaysia and the Straits of Malacca: planning, mooring masters, POAC, fenders and 2026 permit rules.",
+    "image": "/assets/gallery/sts-ops-01.jpg",
+    "imageAlt": "Two VLCC tankers moored alongside for a ship-to-ship transfer, with cargo hose cranes rigged",
+    "answer": "DDS Marine plans and supervises ship-to-ship transfers of crude oil, petroleum products and LPG in the Straits of Malacca. The service covers operational planning, mooring masters, a Person in Overall Advisory Control (POAC), fender and lightering support, and the documentation for the operation, in line with OCIMF guidelines.",
+    "sections": [
+      {
+        "heading": "What is a ship-to-ship transfer?",
+        "paragraphs": [
+          "A ship-to-ship (STS) transfer moves cargo directly between two vessels moored alongside each other, at anchor or underway, without either ship berthing at a terminal. It is commonly used to lighten a deep-laden tanker, combine or split parcels, or move cargo between vessels of different sizes."
+        ]
+      },
+      {
+        "heading": "What DDS Marine provides",
+        "list": [
+          "<strong>Operational planning</strong> for the vessels, cargo, location and weather window",
+          "<strong><a href=\"/services/mooring-master\">Mooring masters</a></strong> for approach, mooring, transfer and unmooring",
+          "<strong><a href=\"/services/poac\">POAC</a></strong> to control and coordinate the whole operation",
+          "<strong>Equipment support</strong>, including fenders and lightering equipment",
+          "<strong>On-site supervision</strong> throughout the transfer",
+          "<strong>Documentation and certification</strong> for the operation"
+        ]
+      },
+      {
+        "heading": "STS rules in Malaysia: what changed in 2026",
+        "paragraphs": [
+          "Malaysia's Exclusive Economic Zone Regulations 2026 came into force on 29 June 2026. In the EEZ and on the continental shelf, an STS cargo transfer now needs <strong>prior written permission from the Government</strong>. Limited exceptions cover vessel safety, saving life at sea and pollution response."
+        ],
+        "list": [
+          "Apply at least <strong>48 hours before</strong> the planned transfer.",
+          "The application includes the STS operation plan, an environmental declaration, the names, flags and IMO numbers of the vessels, the time and location, the cargo and transfer method, and safety measures.",
+          "Giving false information, or not following the approved plan, is an offence.",
+          "A separate Marine Sensitive Area near the eastern approaches to the Singapore Strait has been in force since <strong>11 September 2026</strong>. Anchoring is prohibited there, apart from limited emergency exceptions."
+        ],
+        "after": [
+          "Enforcement is active. In the first reported case, a vessel was detained for about a month after anchoring and carrying out an unauthorised STS transfer inside the Marine Sensitive Area. Operations inside territorial waters or port limits come under separate approvals, so confirm the exact position and the authority responsible before fixing dates."
+        ]
+      },
+      {
+        "heading": "MARPOL requirements for oil tankers",
+        "paragraphs": [
+          "MARPOL Annex I, Chapter 8 applies to oil tankers of 150 gross tonnage and above transferring oil cargo between tankers at sea. It does not apply to bunkering."
+        ],
+        "list": [
+          "Each tanker carries an <strong>STS operations plan</strong> approved by its flag administration, written in the ship's working language.",
+          "The person in overall advisory control must be <strong>qualified</strong> for the role.",
+          "The coastal State is notified <strong>at least 48 hours in advance</strong> when the transfer takes place in its territorial sea or EEZ.",
+          "STS records are kept on board for <strong>three years</strong>."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Enquiry and feasibility",
+        "Vessel particulars, cargo, quantity, location and dates are reviewed for compatibility."
+      ],
+      [
+        "Planning and approvals",
+        "The operation plan, risk assessment, notifications and permits are prepared before the vessels arrive."
+      ],
+      [
+        "Mobilisation",
+        "Mooring master, POAC, fenders, hoses and support craft are arranged."
+      ],
+      [
+        "Mooring and transfer",
+        "Pre-transfer checks are completed, the vessels are moored and cargo is transferred under supervision."
+      ],
+      [
+        "Unmooring and records",
+        "Hoses are drained and disconnected, the vessels separate and the records are completed."
+      ]
+    ],
+    "enquiry": [
+      "Vessel names, IMO numbers and sizes",
+      "Cargo type and quantity",
+      "Preferred location",
+      "Dates or laycan",
+      "At anchor or underway"
+    ],
+    "faqs": [
+      {
+        "question": "How much notice does an STS transfer in Malaysia need?",
+        "answer": "At least 48 hours. MARPOL requires oil tankers to notify the coastal State at least 48 hours in advance, and Malaysia's EEZ Regulations 2026 require the application for permission at least 48 hours before the transfer. Start earlier in practice, because the Government must approve the transfer before it begins."
+      },
+      {
+        "question": "Which cargoes can DDS Marine support in an STS transfer?",
+        "answer": "DDS Marine supports STS transfers of crude oil, petroleum products and LPG."
+      },
+      {
+        "question": "Can an STS transfer take place east of the Singapore Strait?",
+        "answer": "Not without checking the exact position first. Parts of the area often called OPL Singapore now lie inside Malaysia's Marine Sensitive Area, where anchoring is prohibited and cargo transfers need prior written permission."
+      },
+      {
+        "question": "Who controls an STS operation?",
+        "answer": "The person in overall advisory control (POAC) coordinates the operation. Each master remains responsible for the safety of their own vessel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Adnan Sundra & Low: Malaysia's Exclusive Economic Zone Regulations 2026",
+        "url": "https://www.asl.com.my/malaysia-introduces-new-eez-regulations-what-the-shipping-industry-needs-to-know/"
+      },
+      {
+        "label": "China P&I Club bulletin LP 35/2026: Malaysia's new Marine Sensitive Area",
+        "url": "https://www.chinapandi.com/loss-prevention-en/2545.html"
+      },
+      {
+        "label": "SAFETY4SEA, 9 November 2026: vessel detained under the new anchoring restrictions",
+        "url": "https://safety4sea.com/malaysia-detains-vessel-under-new-anchoring-restrictions/"
+      },
+      {
+        "label": "IMO resolution MEPC.186(59), MARPOL Annex I Chapter 8 (regulations 40 to 42)",
+        "url": "https://mardep.gov.hk/filemanager/en/share/aboutus/pdf/scc/scc_p143a.pdf"
+      }
+    ],
+    "related": [
+      "mooring-master",
+      "poac",
+      "marine-advisory"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "mooring-master": {
+    "h1": "Mooring Master Services for STS, FSO and Offshore Operations",
+    "name": "Mooring Master Services",
+    "title": "Mooring Master Services Malaysia | STS & FSO | DDS Marine",
+    "description": "Certified mooring masters for ship-to-ship transfers, FSO and offshore operations in Malaysia and the Straits of Malacca. What they do and how to book one.",
+    "image": "/assets/gallery/sts-ops-03.jpg",
+    "imageAlt": "View along a tanker deck towards the vessel moored alongside during a ship-to-ship transfer",
+    "answer": "DDS Marine provides certified mooring masters for ship-to-ship transfers, FSO and offshore operations, including tandem and side-by-side mooring. The mooring master advises the ship's master on the approach, berthing, mooring and safe separation of the vessels.",
+    "sections": [
+      {
+        "heading": "What does a mooring master do?",
+        "paragraphs": [
+          "A mooring master is an experienced mariner who guides vessels alongside each other, or onto an offshore facility, and oversees the mooring while cargo is transferred. They bring knowledge of close-quarters manoeuvring that a ship's own team may only use occasionally."
+        ],
+        "list": [
+          "Reviews vessel particulars and the mooring plan",
+          "Holds the pre-operation briefing with both bridge teams",
+          "Advises on approach speed, heading and fender landing",
+          "Monitors mooring lines, weather and vessel movement during the transfer",
+          "Advises on unmooring and safe separation"
+        ]
+      },
+      {
+        "heading": "Operations we support",
+        "list": [
+          "<strong><a href=\"/services/sts-services\">Ship-to-ship transfers</a></strong>, with the vessels moored side by side",
+          "<strong>FSO operations</strong>, including tandem and side-by-side mooring",
+          "<strong>Offshore operations</strong> that need specialist mooring supervision"
+        ]
+      },
+      {
+        "heading": "Mooring master and POAC: what is the difference?",
+        "paragraphs": [
+          "The mooring master concentrates on manoeuvring and mooring. The <a href=\"/services/poac\">POAC</a> has overall advisory control of the whole STS operation, from planning to completion. On some operations one suitably qualified person carries out both roles; on larger or longer operations they are separate."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Send the details",
+        "Share the vessels, location, dates and type of operation."
+      ],
+      [
+        "Assignment",
+        "A mooring master suited to the vessels and operation is proposed."
+      ],
+      [
+        "Pre-arrival review",
+        "Mooring plans, fender arrangements and weather limits are checked."
+      ],
+      [
+        "Attendance",
+        "The mooring master boards, briefs the teams and attends the operation."
+      ]
+    ],
+    "enquiry": [
+      "Vessel names, IMO numbers and sizes",
+      "Type of operation (STS, FSO, offshore)",
+      "Location",
+      "Dates and expected duration",
+      "Whether a POAC is also needed"
+    ],
+    "faqs": [
+      {
+        "question": "Does the mooring master replace the ship's master?",
+        "answer": "No. The mooring master advises. The ship's master keeps responsibility for the vessel, its crew and its safety."
+      },
+      {
+        "question": "Can DDS Marine provide a mooring master for an FSO?",
+        "answer": "Yes. DDS Marine provides mooring masters for FSO and offshore operations as well as ship-to-ship transfers, including tandem and side-by-side mooring."
+      },
+      {
+        "question": "Is a mooring master available at short notice?",
+        "answer": "DDS Marine maintains operational readiness for mooring master services. Contact the team with your location and dates to confirm availability for your operation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMO resolution MEPC.186(59), MARPOL Annex I Chapter 8 (regulations 40 to 42)",
+        "url": "https://mardep.gov.hk/filemanager/en/share/aboutus/pdf/scc/scc_p143a.pdf"
+      }
+    ],
+    "related": [
+      "sts-services",
+      "poac",
+      "deep-draft-pilotage"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "poac": {
+    "h1": "POAC Services for STS and Complex Marine Operations",
+    "name": "POAC Services",
+    "title": "POAC Services for STS Operations Malaysia | DDS Marine",
+    "description": "What a POAC is, what MARPOL requires, and how DDS Marine provides POAC services for ship-to-ship transfers and multi-vessel operations in Malaysia.",
+    "image": "/assets/project-img5.png",
+    "imageAlt": "Two tankers moored alongside each other during an STS operation",
+    "answer": "A POAC is the Person in Overall Advisory Control of a ship-to-ship transfer. The POAC coordinates both vessels, checks that the operation follows the approved STS plan, and can advise stopping the transfer if it becomes unsafe. DDS Marine provides POACs for STS transfers and complex multi-vessel operations.",
+    "sections": [
+      {
+        "heading": "What does POAC stand for?",
+        "paragraphs": [
+          "MARPOL Annex I uses the term <strong>person in overall advisory control</strong>. You will also see POAC written as \"Person-in-Overall-Command\" in the industry. Both describe the same role: one qualified person coordinating the whole operation. Each master keeps responsibility for their own ship."
+        ]
+      },
+      {
+        "heading": "What does a POAC do?",
+        "list": [
+          "Confirms that the operation follows the STS operations plan",
+          "Checks that notifications and permits are in place",
+          "Leads the pre-transfer briefing and checklists",
+          "Coordinates communication between the vessels and support craft",
+          "Monitors weather, mooring and transfer conditions",
+          "Advises suspending the operation when limits are reached",
+          "Makes sure the operation is recorded"
+        ]
+      },
+      {
+        "heading": "What the rules require",
+        "paragraphs": [
+          "Regulation 41 of MARPOL Annex I requires the person in overall advisory control to be qualified for all relevant duties, taking into account the IMO and ICS/OCIMF best-practice guidelines. Under regulation 42, the notice to the coastal State must identify the STS service provider or the person in overall advisory control, with contact details."
+        ]
+      },
+      {
+        "heading": "When to appoint a separate POAC",
+        "paragraphs": [
+          "A separate POAC adds the most value when several vessels are involved, the transfer is long, the location is congested, or the vessels' crews have limited STS experience."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Appointment",
+        "The POAC is named early, so their details can go into the notification."
+      ],
+      [
+        "Plan review",
+        "The STS plan, compatibility and risk assessment are reviewed."
+      ],
+      [
+        "Briefing",
+        "Roles, communications and stop criteria are agreed with both vessels."
+      ],
+      [
+        "Control and records",
+        "The POAC coordinates the operation and confirms that it is recorded."
+      ]
+    ],
+    "enquiry": [
+      "Vessel names, IMO numbers and sizes",
+      "Cargo type and quantity",
+      "Location and dates",
+      "Approved STS plan, if available",
+      "Whether mooring masters are also needed"
+    ],
+    "faqs": [
+      {
+        "question": "Is a POAC required for an STS transfer?",
+        "answer": "For oil tankers of 150 gross tonnage and above transferring oil cargo at sea, MARPOL Annex I requires the person in overall advisory control to be qualified for the role."
+      },
+      {
+        "question": "Can the mooring master also be the POAC?",
+        "answer": "Yes, on some operations, if that person is qualified for both roles. On larger or more complex operations the roles are usually kept separate."
+      },
+      {
+        "question": "Does the POAC take over responsibility from the masters?",
+        "answer": "No. The POAC coordinates and advises. Each master remains responsible for the safety of their own vessel and crew."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMO resolution MEPC.186(59), MARPOL Annex I Chapter 8 (regulations 40 to 42)",
+        "url": "https://mardep.gov.hk/filemanager/en/share/aboutus/pdf/scc/scc_p143a.pdf"
+      }
+    ],
+    "related": [
+      "sts-services",
+      "mooring-master",
+      "marine-advisory"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "deep-draft-pilotage": {
+    "h1": "Deep-Draft Vessel Pilotage in the Straits of Malacca and Southeast Asia",
+    "name": "Deep-Draft Pilotage",
+    "title": "Deep-Draft Pilotage, Straits of Malacca | DDS Marine",
+    "description": "Deep-draft pilotage for VLCCs and large vessels in the Straits of Malacca and restricted waters: 3.5 m under-keel clearance, STRAITREP and passage planning.",
+    "image": "/assets/project-img1.jpg",
+    "imageAlt": "Large tanker seen from a launch in calm water",
+    "answer": "DDS Marine provides licensed deep-draft pilots for VLCCs and other large vessels in restricted waterways, congested channels and terminal approaches. Our pilotage work has covered Malaysia, Indonesia, Singapore, Taiwan and Hong Kong.",
+    "sections": [
+      {
+        "heading": "Why deep-draft vessels need specialist pilotage",
+        "paragraphs": [
+          "The Straits of Malacca and Singapore combine heavy traffic, strong tidal streams and limited depth. A laden VLCC has little water under the keel in the shallowest parts and needs time and space to turn or stop, so the timing of the passage matters as much as the route."
+        ]
+      },
+      {
+        "heading": "Key rules for the Straits of Malacca and Singapore",
+        "list": [
+          "<strong>Under-keel clearance:</strong> deep-draught vessels and VLCCs must allow at least <strong>3.5 metres</strong> at all times during the passage.",
+          "<strong>Pilotage:</strong> IMO recommends that deep-draught vessels and VLCCs use the pilotage services of the coastal States within the traffic separation schemes.",
+          "<strong>Deep-water route:</strong> deep-draught vessels use the designated deep-water route in the Singapore Strait.",
+          "<strong>Speed:</strong> VLCCs and deep-draught vessels are advised not to exceed <strong>12 knots</strong> over the ground.",
+          "<strong>STRAITREP:</strong> ship reporting covers, among others, vessels of 300 gross tonnage and above and vessels of 50 metres or more."
+        ],
+        "after": [
+          "Rules and routeing measures are updated from time to time. Always plan with current charts, notices to mariners and local instructions."
+        ]
+      },
+      {
+        "heading": "What our pilots support",
+        "list": [
+          "Transits of restricted and congested waterways",
+          "Port, channel and terminal approaches",
+          "Passage planning around tides and under-keel clearance",
+          "Arrival at <a href=\"/services/sts-services\">STS</a> and offshore locations"
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Vessel details",
+        "Share the draught, dimensions, route and estimated arrival."
+      ],
+      [
+        "Passage review",
+        "Tides, under-keel clearance, traffic and reporting points are reviewed."
+      ],
+      [
+        "Boarding",
+        "The boarding position and time are agreed with the vessel."
+      ],
+      [
+        "Pilotage",
+        "The pilot joins the bridge team for the agreed passage."
+      ]
+    ],
+    "enquiry": [
+      "Vessel name, IMO number and type",
+      "Arrival draught, length and beam",
+      "Route or terminal",
+      "Estimated time of arrival",
+      "Whether laden or in ballast"
+    ],
+    "faqs": [
+      {
+        "question": "How much under-keel clearance does a VLCC need in the Straits of Malacca?",
+        "answer": "At least 3.5 metres at all times during the passage through the Straits of Malacca and Singapore, under the IMO rules for deep-draught vessels and VLCCs."
+      },
+      {
+        "question": "Is a pilot compulsory for a VLCC transiting the Straits of Malacca and Singapore?",
+        "answer": "For a through transit, IMO's rules recommend a pilot for deep-draught vessels and VLCCs rather than making one compulsory. Ports have their own rules, and pilotage is often compulsory for entry."
+      },
+      {
+        "question": "Which areas does DDS Marine cover for pilotage?",
+        "answer": "DDS Marine's deep-draft pilotage work has covered Malaysia, Indonesia, Singapore, Taiwan and Hong Kong."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IMO resolution A.375(10): navigation through the Straits of Malacca and Singapore",
+        "url": "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/AssemblyDocuments/A.375(10).pdf"
+      },
+      {
+        "label": "Safe Passage: The Straits of Malacca and Singapore (published by West P&I)",
+        "url": "https://www.westpandi.com/globalassets/news/safe-passage---the-straits-of-malacca-and-singapore.pdf"
+      }
+    ],
+    "related": [
+      "mooring-master",
+      "marine-advisory",
+      "sts-services"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "marine-advisory": {
+    "h1": "Marine Advisory for the Straits of Malacca",
+    "name": "Marine Advisory",
+    "title": "Marine Advisory, Straits of Malacca | DDS Marine Malaysia",
+    "description": "Independent marine advisory for the Straits of Malacca: route and risk assessment, Malaysian EEZ rules, STS compliance and operational planning.",
+    "image": "/assets/port-sunset.jpg",
+    "imageAlt": "Container port cranes at sunset",
+    "answer": "DDS Marine advises owners, charterers and energy projects on operating in and around the Straits of Malacca. The work covers route and risk assessment, regulatory and compliance guidance, and independent third-party counsel. DDS Marine is Marine Strategic Advisor for Maharani Energy Gateway.",
+    "sections": [
+      {
+        "heading": "What we advise on",
+        "list": [
+          "<strong>Route and risk assessment</strong> for transits and offshore locations",
+          "<strong>Regulatory guidance</strong> on Malaysian and international requirements",
+          "<strong>STS planning</strong>, including location, notifications and approvals",
+          "<strong>Marine operations</strong> for terminals, anchorages and energy projects",
+          "<strong>Independent review</strong> of plans prepared by others"
+        ]
+      },
+      {
+        "heading": "What has changed in Malaysian waters",
+        "paragraphs": [
+          "2026 brought the biggest rule change in years for vessels using Malaysia's EEZ. Voyage orders written before mid-2026 may no longer be compliant."
+        ],
+        "list": [
+          "<strong>29 June 2026:</strong> the Exclusive Economic Zone Regulations 2026 came into force. STS cargo transfers in the EEZ need prior written permission, and bunkering at sea is generally prohibited.",
+          "<strong>11 September 2026:</strong> Marine Sensitive Area Notice 01/2026 took effect near the eastern approaches to the Singapore Strait. Anchoring is prohibited there, apart from limited emergency exceptions.",
+          "<strong>Designated fairways</strong> through that area are limited to vessels of up to 300 metres in length and 40 metres in beam, at a maximum of 12 knots.",
+          "A detained vessel may need security of up to <strong>RM1 million</strong> for its release."
+        ]
+      },
+      {
+        "heading": "Weekly intelligence behind the advice",
+        "paragraphs": [
+          "DDS Marine publishes a <a href=\"/intelligence\">weekly maritime intelligence report</a> and a <a href=\"/dashboard\">risk and market dashboard</a> covering tanker markets, bunker prices, sanctions and Southeast Asian maritime risk. Clients can see the information our advice is based on."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Define the question",
+        "Tell us about the vessel, operation, location and concern."
+      ],
+      [
+        "Agree the scope",
+        "We confirm what will be reviewed and what you will receive."
+      ],
+      [
+        "Assessment",
+        "Rules, risks and practical options are reviewed."
+      ],
+      [
+        "Recommendation",
+        "You receive clear advice, with support during the operation if you need it."
+      ]
+    ],
+    "enquiry": [
+      "Vessel, project or operation",
+      "Location or route",
+      "Timeframe",
+      "The decision you need to make",
+      "Any existing plans or approvals"
+    ],
+    "faqs": [
+      {
+        "question": "Can vessels still anchor in OPL waters east of Singapore?",
+        "answer": "Only after checking the exact position. Part of that area is now a Malaysian Marine Sensitive Area where anchoring is prohibited, apart from limited exceptions for search and rescue, vessel damage and pollution response."
+      },
+      {
+        "question": "Is bunkering allowed in Malaysia's EEZ?",
+        "answer": "It is generally prohibited under the Exclusive Economic Zone Regulations 2026, apart from limited exceptions such as vessels authorised by the Government and search and rescue."
+      },
+      {
+        "question": "Does DDS Marine give legal advice?",
+        "answer": "No. DDS Marine gives marine and operational advice. For legal questions on permits, detention or penalties, use a qualified maritime lawyer or your P&I club."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Adnan Sundra & Low: Malaysia's Exclusive Economic Zone Regulations 2026",
+        "url": "https://www.asl.com.my/malaysia-introduces-new-eez-regulations-what-the-shipping-industry-needs-to-know/"
+      },
+      {
+        "label": "China P&I Club bulletin LP 35/2026: Malaysia's new Marine Sensitive Area",
+        "url": "https://www.chinapandi.com/loss-prevention-en/2545.html"
+      },
+      {
+        "label": "SAFETY4SEA, 9 November 2026: vessel detained under the new anchoring restrictions",
+        "url": "https://safety4sea.com/malaysia-detains-vessel-under-new-anchoring-restrictions/"
+      }
+    ],
+    "related": [
+      "sts-services",
+      "deep-draft-pilotage",
+      "chartering-brokerage"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "bunker-survey": {
+    "h1": "Independent Bunker Survey Services in Malaysia",
+    "name": "Bunker Survey",
+    "title": "Bunker Survey Malaysia: Quantity & Quality | DDS Marine",
+    "description": "Independent bunker quantity and quality surveys in Malaysia, before, during and after delivery. What is checked, which samples to keep and how to book.",
+    "image": "/assets/blog-fott-terminal-2.jpg",
+    "imageAlt": "Tanker deck and manifold alongside a terminal",
+    "answer": "DDS Marine carries out independent bunker surveys before, during and after delivery. The surveyor verifies the quantity delivered, witnesses sampling and checks the documents, so owners and charterers have evidence if there is a shortfall or a fuel quality problem.",
+    "sections": [
+      {
+        "heading": "What a bunker survey checks",
+        "list": [
+          "<strong>Before delivery:</strong> tank soundings, fuel temperature and fuel remaining on board",
+          "<strong>During delivery:</strong> the transfer, sampling and any sign of air in the fuel",
+          "<strong>After delivery:</strong> closing measurements and the calculated quantity received",
+          "<strong>Documents:</strong> the bunker delivery note, sample labels and seal numbers"
+        ]
+      },
+      {
+        "heading": "Quantity and quality are separate risks",
+        "paragraphs": [
+          "A quantity survey shows how much fuel was delivered. It does not prove the fuel is suitable. Quality is confirmed by laboratory analysis of a representative sample, normally against the ISO 8217 grade ordered."
+        ]
+      },
+      {
+        "heading": "Fuel rules to know",
+        "list": [
+          "The global sulphur limit is <strong>0.50%</strong>, or <strong>0.10%</strong> inside emission control areas, unless the ship uses an approved exhaust gas cleaning system.",
+          "The bunker delivery note is kept on board for <strong>three years</strong>.",
+          "The MARPOL sample is kept until the fuel is substantially consumed, and for at least <strong>12 months</strong>."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Booking",
+        "Share the vessel, port, supplier, grade and quantity."
+      ],
+      [
+        "Opening survey",
+        "Tanks are measured before the delivery starts."
+      ],
+      [
+        "Attendance",
+        "The surveyor attends the delivery and sampling."
+      ],
+      [
+        "Closing survey and report",
+        "Final figures and any differences are recorded."
+      ]
+    ],
+    "enquiry": [
+      "Vessel name and IMO number",
+      "Port or anchorage",
+      "Delivery date and supplier",
+      "Fuel grade and quantity",
+      "Quantity, quality or both"
+    ],
+    "faqs": [
+      {
+        "question": "When should a bunker survey be booked?",
+        "answer": "Before the delivery starts. The opening measurement is essential, and it cannot be recreated once fuel has been transferred."
+      },
+      {
+        "question": "Who can appoint a bunker surveyor?",
+        "answer": "Shipowners, charterers and operators can all appoint one. An independent surveyor is useful when the party paying for the fuel is not on board."
+      },
+      {
+        "question": "What happens if the quantity does not match?",
+        "answer": "The surveyor records the difference with measurements and documents. The vessel can then issue a letter of protest and make a claim to the supplier."
+      }
+    ],
+    "sources": [],
+    "related": [
+      "bunker-fuel-supply",
+      "marine-advisory",
+      "chartering-brokerage"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "bunker-fuel-supply": {
+    "h1": "Bunker Fuel Supply at Malaysian Ports",
+    "name": "Bunker Fuel Supply",
+    "title": "Bunker Fuel Supply Malaysia: VLSFO, MGO, HSFO | DDS Marine",
+    "description": "VLSFO, MGO and HSFO bunker supply at designated Malaysian ports through DDS Marine's supplier network. Grades, 2026 EEZ bunkering rules and how to order.",
+    "image": "/assets/project-img2.png",
+    "imageAlt": "Tanker at anchor seen from the bow",
+    "answer": "DDS Marine coordinates bunker fuel supply through its supplier network at designated Malaysian ports, including VLSFO, MGO and HSFO. Availability depends on the port, date, grade and quantity.",
+    "sections": [
+      {
+        "heading": "Fuel grades",
+        "list": [
+          "<strong>VLSFO</strong> (very low sulphur fuel oil): up to 0.50% sulphur, for ships without an exhaust gas cleaning system",
+          "<strong>MGO</strong> (marine gas oil): a distillate fuel, used where a cleaner or lower-sulphur fuel is needed",
+          "<strong>HSFO</strong> (high sulphur fuel oil): for ships fitted with an approved exhaust gas cleaning system"
+        ]
+      },
+      {
+        "heading": "Bunkering in Malaysia's EEZ is now restricted",
+        "paragraphs": [
+          "Malaysia's Exclusive Economic Zone Regulations 2026, in force since 29 June 2026, generally prohibit bunkering between vessels in the EEZ. Limited exceptions include vessels authorised by the Government. Plan the delivery at a port or an approved location, and do not rely on past practice offshore."
+        ]
+      },
+      {
+        "heading": "Follow the market",
+        "paragraphs": [
+          "Our <a href=\"/dashboard\">weekly dashboard</a> shows Singapore and Fujairah bunker prices, and the <a href=\"/intelligence\">weekly intelligence report</a> explains what is moving them."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Send your requirement",
+        "Vessel, port, dates, grade and quantity."
+      ],
+      [
+        "Quotation",
+        "Availability and price are checked with the supplier network."
+      ],
+      [
+        "Confirmation",
+        "Terms, delivery window and specification are confirmed."
+      ],
+      [
+        "Delivery",
+        "The delivery is coordinated with the vessel and its agent."
+      ]
+    ],
+    "enquiry": [
+      "Vessel name and IMO number",
+      "Port or anchorage",
+      "Estimated arrival and departure",
+      "Fuel grade and quantity",
+      "Any special specification"
+    ],
+    "faqs": [
+      {
+        "question": "Which bunker fuels can DDS Marine arrange?",
+        "answer": "VLSFO, MGO and HSFO, through its supplier network and subject to availability at the port."
+      },
+      {
+        "question": "Can a ship take bunkers offshore in Malaysia's EEZ?",
+        "answer": "Generally not. The Exclusive Economic Zone Regulations 2026 prohibit bunkering between vessels in the EEZ, apart from limited exceptions such as vessels authorised by the Government."
+      },
+      {
+        "question": "Can DDS Marine arrange a bunker survey as well?",
+        "answer": "Yes. DDS Marine provides <a href=\"/services/bunker-survey\">bunker quantity and quality surveys</a>. If you need a surveyor who is fully independent of the supply, say so when you enquire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Adnan Sundra & Low: Malaysia's Exclusive Economic Zone Regulations 2026",
+        "url": "https://www.asl.com.my/malaysia-introduces-new-eez-regulations-what-the-shipping-industry-needs-to-know/"
+      },
+      {
+        "label": "China P&I Club bulletin LP 35/2026: Malaysia's new Marine Sensitive Area",
+        "url": "https://www.chinapandi.com/loss-prevention-en/2545.html"
+      }
+    ],
+    "related": [
+      "bunker-survey",
+      "chartering-brokerage",
+      "marine-advisory"
+    ],
+    "reviewed": "2026-12-23"
+  },
+  "chartering-brokerage": {
+    "h1": "Tanker Chartering and Shipbroking from Malaysia",
+    "name": "Ship Chartering & Brokerage",
+    "title": "Tanker Chartering & Shipbroking Malaysia | DDS Marine",
+    "description": "Tanker chartering and shipbroking from Malaysia for VLCC, Suezmax, Aframax and MR vessels: vessel sourcing, charter party negotiation and post-fixture.",
+    "image": "/assets/hero-ship.jpg",
+    "imageAlt": "Crude oil tanker underway at sunset",
+    "answer": "DDS Marine provides tanker chartering and shipbroking from Malaysia, covering vessel sourcing, charter party negotiation, post-fixture work and vessel operations. Its chartering activity includes VLCC, Suezmax, Aframax and MR tankers.",
+    "sections": [
+      {
+        "heading": "What we do",
+        "list": [
+          "<strong>Vessel sourcing</strong> for charterers and cargo interests",
+          "<strong>Employment opportunities</strong> for shipowners",
+          "<strong>Negotiation</strong> of main terms and charter party details",
+          "<strong>Post-fixture</strong> support, including voyage follow-up and documents",
+          "<strong>Contract management</strong> through to completion"
+        ]
+      },
+      {
+        "heading": "Tanker sizes at a glance",
+        "paragraphs": [
+          "Size ranges vary slightly between sources. These are typical industry figures in deadweight tonnes (dwt)."
+        ],
+        "list": [
+          "<strong>VLCC:</strong> about 200,000 to 320,000 dwt, long-haul crude",
+          "<strong>Suezmax:</strong> about 120,000 to 200,000 dwt, crude",
+          "<strong>Aframax:</strong> about 80,000 to 120,000 dwt, regional crude",
+          "<strong>MR:</strong> about 25,000 to 55,000 dwt, refined products"
+        ]
+      },
+      {
+        "heading": "Common charter types",
+        "list": [
+          "<strong>Voyage charter:</strong> the vessel is hired for one voyage. The owner normally pays for fuel and port costs.",
+          "<strong>Time charter:</strong> the vessel is hired for a period. The charterer normally pays for fuel and port costs.",
+          "<strong>Bareboat charter:</strong> the charterer takes over the vessel and provides the crew and management."
+        ]
+      },
+      {
+        "heading": "Market context",
+        "paragraphs": [
+          "The <a href=\"/intelligence\">DDS Weekly Maritime Intelligence report</a> covers tanker markets and freight sentiment, and the <a href=\"/dashboard\">dashboard</a> gives a one-page view."
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Requirement",
+        "Cargo, size, load and discharge areas, laycan and terms."
+      ],
+      [
+        "Market check",
+        "Suitable vessels or cargoes are identified and compared."
+      ],
+      [
+        "Negotiation",
+        "Main terms, subjects and charter party details are agreed."
+      ],
+      [
+        "Fixture and follow-up",
+        "The recap is issued and the voyage is followed through post-fixture."
+      ]
+    ],
+    "enquiry": [
+      "Cargo type and quantity, or vessel details",
+      "Load and discharge ports or areas",
+      "Laycan",
+      "Charter type and duration",
+      "Vetting or approval requirements"
+    ],
+    "faqs": [
+      {
+        "question": "What tanker sizes does DDS Marine charter?",
+        "answer": "DDS Marine's chartering activity includes VLCC, Suezmax, Aframax and MR tankers, subject to the market and available tonnage."
+      },
+      {
+        "question": "Does DDS Marine work with shipowners as well as charterers?",
+        "answer": "Yes. DDS Marine works with owners, charterers and traders, sourcing vessels for cargoes and employment for vessels."
+      },
+      {
+        "question": "What information is needed to charter a tanker?",
+        "answer": "The cargo and quantity, load and discharge areas, laycan, charter type, and any vetting or approval requirements."
+      }
+    ],
+    "sources": [],
+    "related": [
+      "marine-advisory",
+      "sts-services",
+      "bunker-fuel-supply"
+    ],
+    "reviewed": "2026-12-23"
+  }
+}
