@@ -10,7 +10,7 @@ Last issue we warned against reading a falling oil price as a falling risk premi
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Two weeks ago the market was pricing a Hormuz deal. This week the US Navy fired on a ship trying to reach Iran. That is the distance between headline and reality in this trade."
 

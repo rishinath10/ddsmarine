@@ -10,7 +10,7 @@ The 60-day Islamabad MoU lapsed at midnight on 17 August with no deal, no extens
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "A chief engineer went to work this week and did not come home. Before we talk about worldscale points, we should sit with that."
 

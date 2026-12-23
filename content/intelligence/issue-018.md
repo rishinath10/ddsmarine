@@ -23,7 +23,7 @@ The war came ashore in Saudi Arabia and Kuwait this week, and it cost lives. A H
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Oil rose 7% this week. The true cost of the week was counted in lives, not dollars."
 

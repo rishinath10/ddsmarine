@@ -10,7 +10,7 @@ Two chokepoints are now in play. Hormuz remains contested, and this week Saudi A
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "We built a bypass for Hormuz. This week the bypass became a casualty too."
 

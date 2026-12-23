@@ -11,7 +11,7 @@ The pause we reported in Issue 005 is over. On 30 August the US struck two Irani
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Believe the tracker, not the transcript. That gap is the whole story this week."
 

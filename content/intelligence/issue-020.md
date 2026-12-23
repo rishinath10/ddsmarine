@@ -23,7 +23,7 @@ This was the week the war reached the anchorage. Between 4 and 6 December five t
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "The safe place to wait is no longer safe."
 

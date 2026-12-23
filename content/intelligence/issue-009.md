@@ -10,7 +10,7 @@ Last week the bypass went down. This week it came back — and was shot at. Saud
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "The bypass is back. The risk simply moved to the other coast."
 

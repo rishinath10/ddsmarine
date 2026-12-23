@@ -14,7 +14,7 @@ Iran has turned the recovery in Gulf exports into a target. At least 13 tankers 
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Exports found a way around the Strait. The attacks are now finding a way around the exports."
 

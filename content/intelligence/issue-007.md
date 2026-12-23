@@ -10,7 +10,7 @@ The tanker war has become a broader assault on merchant shipping. Iran states it
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "When both chokepoints are contested at once, the corridor you can still count on stops being a convenience and becomes the business."
 

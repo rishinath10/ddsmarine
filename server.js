@@ -186,7 +186,7 @@ const FOUNDER = {
   '@id': FOUNDER_ID,
   name: 'Capt. Dinesh Naidu KC',
   alternateName: ['Capt. Dineshnaidu Kalaichelvan', 'Capt. Dinesh'],
-  jobTitle: 'Founder & Chairman',
+  jobTitle: 'Founder & Managing Director',
   url: FOUNDER_ID,
   worksFor: { '@id': ORG_ID }
 };
@@ -507,7 +507,7 @@ app.get('/llms.txt', (req, res) => {
     '',
     '> DDS Marine Energy Services Sdn. Bhd. is a marine energy services company headquartered in Penang, Malaysia (founded 2020). It provides ship-to-ship (STS) transfer services, deep-draft vessel pilotage, mooring master services, bunkering, ship chartering and brokerage, and marine advisory across the Straits of Malacca and Southeast Asia, with offices in Kuala Lumpur, Muar and Singapore and a network reaching Hong Kong, India and Dubai.',
     '',
-    'Headquarters: 3J-13-1 Straits Quay, Jalan Seri Tanjung Pinang, Tanjung Tokong, 10470 Pulau Pinang, Malaysia. Phone: +60 16-506 3003. Email: info@ddsmarine.com. Founder & Chairman: Capt. Dinesh Naidu KC.',
+    'Headquarters: 3J-13-1 Straits Quay, Jalan Seri Tanjung Pinang, Tanjung Tokong, 10470 Pulau Pinang, Malaysia. Phone: +60 16-506 3003. Email: info@ddsmarine.com. Founder & Managing Director: Capt. Dinesh Naidu KC.',
     '',
     '## Company',
     '',
@@ -663,7 +663,7 @@ app.get('/projects', (req, res) => {
 app.get('/team', (req, res) => {
     res.render('team', { 
         title: 'Team | Capt. Dinesh & DDS Marine Leadership',
-        description: 'Meet the experienced leadership team behind DDS Marine, led by Managing Director Capt. Dinesh.',
+        description: 'Meet the experienced leadership team behind DDS Marine, led by Founder and Managing Director Capt. Dinesh Naidu KC.',
         path: '/team',
         articleSchema: ldJson({ '@context': 'https://schema.org', '@type': 'ProfilePage', url: SITE_URL + '/team', mainEntity: FOUNDER })
     });

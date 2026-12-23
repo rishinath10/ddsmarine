@@ -10,7 +10,7 @@ The conflict's centre of gravity moved to Saudi Arabia this week. Houthi attacks
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "In a week of claims and counter-claims, the only safe position is the verified one."
 

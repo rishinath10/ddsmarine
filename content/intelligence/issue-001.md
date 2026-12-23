@@ -10,7 +10,7 @@ The tanker complex remains dominated by geopolitical risk rather than a conventi
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "The present tanker market is not simply a freight market; it is a risk-allocation market."
 

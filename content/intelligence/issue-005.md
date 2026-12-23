@@ -10,7 +10,7 @@ The tone this week is cautiously different from Issue 004. Kpler's count of Horm
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "A quieter week is not the same as a settled one. We should read it that way."
 

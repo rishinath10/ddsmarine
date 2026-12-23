@@ -10,7 +10,7 @@ The attacks crossed a new line this week: ships are now being sunk. The Singapor
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Our industry measures risk in money. This week it had to be measured in ships lost."
 

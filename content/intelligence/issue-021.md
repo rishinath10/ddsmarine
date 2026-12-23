@@ -23,7 +23,7 @@ Last week the war reached the anchorage. This week it reached the whole supply c
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "There is no quiet link left in the chain."
 

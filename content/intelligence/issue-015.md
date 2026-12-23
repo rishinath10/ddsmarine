@@ -23,7 +23,7 @@ The oil market priced in peace this week; the sea did not. After the US midterms
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Oil traders have priced in peace. The ships in the Gulf are still waiting for it."
 

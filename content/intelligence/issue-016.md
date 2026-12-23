@@ -23,7 +23,7 @@ The war at sea intensified this week while the markets that depend on it eased. 
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "Freight has halved. The attacks have not. We must not mistake a cheaper market for a safer sea."
 

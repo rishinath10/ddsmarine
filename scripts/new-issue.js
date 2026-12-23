@@ -81,7 +81,7 @@ async function main() {
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "${ceoQuote || '[Pull-quote]'}"
 

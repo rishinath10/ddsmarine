@@ -10,7 +10,7 @@ Two lines were crossed this week. At sea, a tanker in the Strait of Hormuz was d
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "When Singapore fuel costs more than Fujairah fuel, the war has reached our own bunker market."
 

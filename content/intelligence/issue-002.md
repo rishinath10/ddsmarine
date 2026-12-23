@@ -9,7 +9,7 @@ Oil has fallen sharply since our last issue — Brent is off more than eleven pe
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "A falling oil price is not the same thing as a falling risk. This week, the gap between the two is the whole story."
 

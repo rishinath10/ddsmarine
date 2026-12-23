@@ -10,7 +10,7 @@ The Gulf is shipping more oil than at any point since the war began, and the ris
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "When every gauge reads maximum, read the gauges more carefully."
 

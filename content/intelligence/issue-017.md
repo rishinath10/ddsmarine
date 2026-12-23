@@ -23,7 +23,7 @@ The war widened this week. Iran struck at US positions in Bahrain and Kuwait for
 
 ## CEO Market Commentary
 
-> **Capt. Dinesh Naidu KC — Founder & Chairman, DDS Marine Group**
+> **Capt. Dinesh Naidu KC — Founder & Managing Director, DDS Marine Group**
 >
 > "When a seafarer goes missing, the price of oil tells us nothing about the state of the sea."
 
