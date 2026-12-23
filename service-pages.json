@@ -570,7 +570,16 @@
         "answer": "The surveyor records the difference with measurements and documents. The vessel can then issue a letter of protest and make a claim to the supplier."
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "label": "IMO: the 2020 global sulphur limit",
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx"
+      },
+      {
+        "label": "IMO resolution MEPC.176(58), MARPOL Annex VI (regulation 18, fuel oil quality)",
+        "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/176(58).pdf"
+      }
+    ],
     "related": [
       "bunker-fuel-supply",
       "marine-advisory",
@@ -655,6 +664,10 @@
       {
         "label": "China P&I Club bulletin LP 35/2026: Malaysia's new Marine Sensitive Area",
         "url": "https://www.chinapandi.com/uploads/20261104/LP352026%20Malaysia%E2%80%99s%20New%20Marine%20Sensitive%20Area%20Implications%20for%20Vessel%20Operations.pdf"
+      },
+      {
+        "label": "IMO: the 2020 global sulphur limit",
+        "url": "https://www.imo.org/en/mediacentre/hottopics/pages/sulphur-2020.aspx"
       }
     ],
     "related": [
