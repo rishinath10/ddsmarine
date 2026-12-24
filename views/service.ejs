@@ -1,6 +1,6 @@
 <%- include('partials/head') %>
 <%- include('partials/header') %>
-<% var prose = '[&_a]:text-gold-dark [&_a]:font-semibold [&_a]:underline [&_a]:decoration-gold/40 [&_a]:underline-offset-4 hover:[&_a]:decoration-gold-dark [&_strong]:text-navy [&_strong]:font-semibold'; %>
+<% var prose = '[&_a]:text-navy [&_a]:font-semibold [&_a]:underline [&_a]:decoration-gold [&_a]:underline-offset-4 hover:[&_a]:text-gold-dark [&_strong]:text-navy [&_strong]:font-semibold'; %>
 
 <section class="relative min-h-[52vh] flex items-end overflow-hidden pt-28 pb-14">
   <div class="absolute inset-0">
@@ -52,7 +52,7 @@
         </div>
       </section>
 
-      <div class="mt-12 pt-6 border-t border-hairline text-sm text-slate-500 leading-relaxed">
+      <div class="mt-12 pt-6 border-t border-hairline text-sm text-slate-600 leading-relaxed">
         <% if (page.sources.length) { %><h2 class="font-heading font-bold text-navy">Sources</h2>
         <ul class="mt-2 space-y-1.5"><% page.sources.forEach(function (s) { %><li><a href="<%= s.url %>" target="_blank" rel="noopener" class="underline decoration-gold/50 underline-offset-4 hover:text-gold-dark break-words"><%= s.label %></a></li><% }); %></ul><% } %>
         <p class="<%= page.sources.length ? 'mt-4' : '' %>">Last reviewed <time datetime="<%= page.reviewed %>"><%= reviewedLabel %></time>. General information, not legal advice. Confirm current requirements with the relevant authority before an operation.</p>

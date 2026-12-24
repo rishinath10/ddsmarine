@@ -91,8 +91,8 @@ app.use((req, res, next) => {
 });
 app.disable('x-powered-by');
 // Standard security headers. No full Content-Security-Policy yet: the site
-// loads Tailwind, Alpine, Google Analytics and LinkedIn from CDNs with inline
-// scripts, so only framing is restricted (stops clickjacking).
+// uses inline scripts and loads Google Analytics and LinkedIn from their own
+// servers, so only framing is restricted (stops clickjacking).
 app.use((req, res, next) => {
   res.set({
     'Strict-Transport-Security': 'max-age=31536000; includeSubDomains',

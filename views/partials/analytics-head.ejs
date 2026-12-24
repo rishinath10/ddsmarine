@@ -33,9 +33,23 @@
     gtag('js', new Date());
     gtag('config', A.gaId);
 
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(A.gaId);
-    document.head.appendChild(s);
+    // The Google script is heavy, so it loads two seconds after the page has
+    // finished, or at the visitor's first tap, scroll or key press. Everything
+    // above is queued in dataLayer until then. The thank-you page loads it
+    // straight away so contact-form leads are always counted.
+    var loaded = false;
+    var triggers = ['pointerdown', 'touchstart', 'keydown', 'scroll'];
+    function loadGa() {
+      if (loaded) return;
+      loaded = true;
+      triggers.forEach(function (t) { window.removeEventListener(t, loadGa); });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(A.gaId);
+      document.head.appendChild(s);
+    }
+    if (location.pathname === '/thankyou') { loadGa(); return; }
+    triggers.forEach(function (t) { window.addEventListener(t, loadGa, { passive: true }); });
+    window.addEventListener('load', function () { setTimeout(loadGa, 2000); });
   })();
 </script>

@@ -88,17 +88,16 @@
   <% var crumbs = locals.noindex ? '' : breadcrumbSchema(locals.path, locals.crumbName || title); if (crumbs) { %>
   <script type="application/ld+json"><%- crumbs %></script>
   <% } %>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
-    rel="stylesheet">
+  <!-- Fonts are served from our own site (see tailwind.css). The two used on
+       every page are fetched early so text appears in its final font. -->
+  <link rel="preload" href="/assets/fonts/jost.woff2?v=1" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/eb-garamond.woff2?v=1" as="font" type="font/woff2" crossorigin>
   <!-- Pinned to matching exact versions, not a floating @3.x.x range: the
        collapse plugin and Alpine core resolving to different 3.x releases
        independently broke x-collapse's height animation site-wide
        (element became visible via x-show but height stayed locked at 0). -->
-  <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.16.3/dist/cdn.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.16.3/dist/cdn.min.js"></script>
+  <script defer src="/assets/vendor/alpine-collapse-3.16.3.min.js?v=1"></script>
+  <script defer src="/assets/vendor/alpine-3.16.3.min.js?v=1"></script>
 
   <style>
     html {
