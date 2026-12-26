@@ -3696,5 +3696,561 @@
     },
     "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-021.pdf",
     "published": true
+  },
+  {
+    "slug": "issue-022",
+    "issueNumber": 22,
+    "title": "DDS Weekly Maritime Intelligence — Issue 022",
+    "headline": "The Risk Moved When the Ships Did",
+    "date": "2026-12-25",
+    "coverImage": "/assets/hero-ship.jpg",
+    "excerpt": "At least 20 vessels are reported hit from the northern Gulf to the Red Sea, and tankers are struck off Sohar, where operators had moved STS work. Brent touches US$93.90 but ends the week only 0.9% higher at US$90.80; Singapore VLSFO holds at US$770–785 with supply tight for the holidays.",
+    "stats": [
+      {
+        "label": "Brent Crude",
+        "value": "US$90.80/bbl",
+        "change": "▲ Thursday's settlement, Feb contract; up 0.9% on the week after 93.90 on Tuesday",
+        "direction": "up"
+      },
+      {
+        "label": "WTI Crude",
+        "value": "US$80.93/bbl",
+        "change": "▬ Thursday's settlement; little changed on the week after 84.34 on Tuesday",
+        "direction": "flat"
+      },
+      {
+        "label": "Vessels Hit",
+        "value": "At least 20",
+        "change": "▲ 18–24 Dec, Gulf and Red Sea; 15 were tankers or gas carriers, against 11 last week",
+        "direction": "up"
+      },
+      {
+        "label": "Singapore VLSFO",
+        "value": "US$770–785/mt",
+        "change": "▼ ENGINE 770 on Friday, Integr8 785 on Thursday; steady to US$9 lower",
+        "direction": "down"
+      },
+      {
+        "label": "Singapore Lead Times",
+        "value": "13–18 days",
+        "change": "▬ VLSFO on 23 December, after 12–20; HSFO 12–15; LSMGO about 10 (ENGINE)",
+        "direction": "flat"
+      },
+      {
+        "label": "Fujairah Premium",
+        "value": "+US$10 to +21/mt",
+        "change": "▲ Integr8 +10, ENGINE +21 on 23 December; was –7 to +10 last week",
+        "direction": "up"
+      }
+    ],
+    "ceoQuote": "A safer place is only safer until everyone goes there.",
+    "riskLevel": "Critical",
+    "contentFile": "content/intelligence/issue-022.md",
+    "highlights": [
+      "At least 20 vessels reported hit, 18–24 December; 13 were at anchor, moored or in a transfer area",
+      "Tankers hit off Sohar, where operators had moved STS work from Fujairah",
+      "Seven tankers hit in the northern Gulf; Red Sea terminals at Ras Isa and Jazan attacked",
+      "Brent touches US$93.90, then ends the week 0.9% higher at US$90.80",
+      "Singapore VLSFO steady at US$770–785; Singapore and Port Klang tight for the holidays",
+      "EU 22nd package adopted; Iran's ban on Israeli port callers starts 1 January",
+      "Malaysia's Parliament passes its own admiralty law",
+      "Suezmax, Aframax, LPG and LNG scores ease; none rise",
+      "Seven-Day Outlook"
+    ],
+    "dashboard": {
+      "dataCutoff": "2026-12-25",
+      "coverage": "18–25 December 2026",
+      "summary": "Attacks followed STS work south from Fujairah to Sohar, and most ships were hit while stopped. Oil jumped on Tuesday, then gave most of it back. Singapore fuel prices are steady, but supply is tight for the holidays.",
+      "bluf": [
+        {
+          "title": "Attacks reach Sohar",
+          "text": "Some operators had moved transfers south from Fujairah. Tankers were then hit off Sohar on 21 and 24 December. Moving an STS operation moves the risk with the ships."
+        },
+        {
+          "title": "Stopped ships are the target",
+          "text": "At least 20 vessels were reported hit from 18 to 24 December. Thirteen were at anchor, moored or in a transfer area; 15 were tankers or gas carriers."
+        },
+        {
+          "title": "Two compliance dates",
+          "text": "On 1 January Iran says it will start barring ships that have called at Israeli ports. From 19 March 2027 tankers insured in Russia lose EU maritime services."
+        },
+        {
+          "title": "Oil calm, bunkers tight",
+          "text": "Brent settled at US$90.80, up 0.9% on the week. Singapore VLSFO is US$770–785/mt with lead times of 13–18 days, and Port Klang is short of all main grades."
+        }
+      ],
+      "oil": [
+        {
+          "label": "Brent crude (Feb)",
+          "value": "US$90.80/bbl",
+          "note": "Up 0.9% on the week, after 93.90 on Tuesday; March contract 88.22",
+          "direction": "up",
+          "source": "Reuters / Bloomberg"
+        },
+        {
+          "label": "WTI crude (Feb)",
+          "value": "US$80.93/bbl",
+          "note": "Little changed on the week, after 84.34 on Tuesday",
+          "direction": "flat",
+          "source": "Reuters / Bloomberg"
+        },
+        {
+          "label": "US crude stocks",
+          "value": "423.3m bbl",
+          "note": "Up 0.8m bbl, the sixth rise in seven weeks",
+          "direction": "up",
+          "source": "EIA",
+          "when": "Week to 18 Dec"
+        }
+      ],
+      "oilPriceNote": "Settlement, Thu 24 Dec",
+      "brentWeek": [
+        {
+          "label": "Fri 18 Dec",
+          "value": 90.02,
+          "kind": "Settlement"
+        },
+        {
+          "label": "Mon 21 Dec",
+          "value": 90.61,
+          "kind": "Settlement"
+        },
+        {
+          "label": "Tue 22 Dec",
+          "value": 93.9,
+          "kind": "Settlement"
+        },
+        {
+          "label": "Wed 23 Dec",
+          "value": 90.65,
+          "kind": "Settlement"
+        },
+        {
+          "label": "Thu 24 Dec",
+          "value": 90.8,
+          "kind": "Settlement"
+        }
+      ],
+      "brentWeekNote": "US$/bbl, February contract, settlements. Markets closed on Friday 25 December. Issue 021 showed 88.60 for 18 December, taken at 17:00 SGT.",
+      "baseCase": "Brent (March contract, US$88.22 on Thursday) trades US$85–94 from 26 December to 1 January. A closed loading port or transfer hub could lift it above US$94; a pause in attacks could take it below US$85.",
+      "bunkers": [
+        {
+          "grade": "VLSFO",
+          "hub": "Singapore",
+          "low": 770,
+          "high": 785,
+          "prevLow": 779,
+          "prevHigh": 785
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Singapore",
+          "low": 565,
+          "high": 575,
+          "prevLow": 570,
+          "prevHigh": 570
+        },
+        {
+          "grade": "LSMGO",
+          "hub": "Singapore",
+          "low": 937,
+          "high": 950,
+          "prevLow": 970,
+          "prevHigh": 970
+        },
+        {
+          "grade": "VLSFO",
+          "hub": "Fujairah",
+          "low": 795,
+          "high": 795,
+          "prevLow": 795,
+          "prevHigh": 795
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Fujairah",
+          "low": 575,
+          "high": 575,
+          "prevLow": 575,
+          "prevHigh": 575
+        }
+      ],
+      "bunkerNote": "Singapore ranges span ENGINE (25 December, 12:00 SGT) and Integr8 (24 December). Fujairah figures are Integr8 indications that match last week's exactly and may not have been updated; ENGINE put Fujairah VLSFO US$21 above Singapore on 23 December. Lead times: VLSFO 13–18 days, HSFO 12–15, LSMGO about 10.",
+      "premiumHistory": [
+        {
+          "issue": 9,
+          "label": "25 Sep",
+          "low": 85,
+          "high": 122
+        },
+        {
+          "issue": 10,
+          "label": "2 Oct",
+          "low": 85,
+          "high": 85
+        },
+        {
+          "issue": 11,
+          "label": "9 Oct",
+          "low": 75,
+          "high": 82
+        },
+        {
+          "issue": 12,
+          "label": "16 Oct",
+          "low": 50,
+          "high": 66
+        },
+        {
+          "issue": 13,
+          "label": "23 Oct",
+          "low": 33,
+          "high": 40
+        },
+        {
+          "issue": 14,
+          "label": "30 Oct",
+          "low": -12,
+          "high": -5
+        },
+        {
+          "issue": 15,
+          "label": "6 Nov",
+          "low": 0,
+          "high": 22
+        },
+        {
+          "issue": 16,
+          "label": "13 Nov",
+          "low": -60,
+          "high": 5
+        },
+        {
+          "issue": 17,
+          "label": "20 Nov",
+          "low": -15,
+          "high": -14
+        },
+        {
+          "issue": 18,
+          "label": "27 Nov",
+          "low": -46,
+          "high": -23
+        },
+        {
+          "issue": 19,
+          "label": "4 Dec",
+          "low": -2,
+          "high": 25
+        },
+        {
+          "issue": 20,
+          "label": "11 Dec",
+          "low": -20,
+          "high": -7
+        },
+        {
+          "issue": 21,
+          "label": "18 Dec",
+          "low": -7,
+          "high": 10
+        },
+        {
+          "issue": 22,
+          "label": "24 Dec",
+          "low": 10,
+          "high": 21
+        }
+      ],
+      "incidentsNote": "At least 20 vessels were reported hit, 18–24 December. Thirteen were at anchor, moored or in a transfer area. The count uses security-firm and government reports as well as UKMTO, so it is higher than UKMTO's own.",
+      "claimsTitle": "Claims and unconfirmed reports",
+      "incidents": [
+        {
+          "status": "confirmed",
+          "vessel": "Al Tarf (tanker)",
+          "date": "24 Dec",
+          "location": "At anchor 22 nm N of Sohar",
+          "outcome": "Three injured, two missing.",
+          "source": "UKMTO / Indian govt"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tug at a tanker",
+          "date": "24 Dec",
+          "location": "Near Shinas, Oman",
+          "outcome": "Hit; crews safe.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "24 Dec",
+          "location": "19 nm NE of Khasab",
+          "outcome": "Attack reported; crew safe.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Floria, Wildebeest, Stella (tankers)",
+          "date": "23 Dec",
+          "location": "Waiting and transfer areas off Basra",
+          "outcome": "Drones; no casualties.",
+          "source": "Iraqi military"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "GasLog Greece (LNG)",
+          "date": "22 Dec",
+          "location": "STS 7 nm SE of Khor Fakkan",
+          "outcome": "Hull breach; fire put out; crew accounted for.",
+          "source": "UKMTO / Riviera"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Charlotte Maersk (container)",
+          "date": "22 Dec",
+          "location": "At anchor E of Khor Fakkan",
+          "outcome": "Superficial, believed debris; crew safe.",
+          "source": "UKMTO / Maersk"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Ophelia I (products)",
+          "date": "22 Dec",
+          "location": "At anchor, Khor Al Zubair",
+          "outcome": "Minor damage; crew safe.",
+          "source": "Marisks / Reuters"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Trident 9 (crude)",
+          "date": "22 Dec",
+          "location": "Near Basra Oil Terminal",
+          "outcome": "Bridge hit; suspected unexploded device.",
+          "source": "Iraqi military"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Noore Al Ahemad (dhow)",
+          "date": "22 Dec",
+          "location": "W of Khasab",
+          "outcome": "Fire; 12 rescued, one missing. Date is that of the warning.",
+          "source": "Marisks"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Bani Yas (tanker)",
+          "date": "21 Dec",
+          "location": "At anchor 8 nm N of Sohar",
+          "outcome": "Hit; crew safe.",
+          "source": "UKMTO / Vanguard"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "21 Dec",
+          "location": "32 nm SE of Al Faw",
+          "outcome": "Two projectiles; no casualties.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "SHT2 (products)",
+          "date": "20 Dec",
+          "location": "STS area S of Al Faw",
+          "outcome": "Drone hit funnel; crew safe.",
+          "source": "UKMTO / Marisks"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Elka Cosmos (products)",
+          "date": "20 Dec",
+          "location": "Alongside at Jazan",
+          "outcome": "One killed, one injured.",
+          "source": "Marisks / MSCIO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Dara (bulk carrier)",
+          "date": "20 Dec",
+          "location": "Strait, outbound",
+          "outcome": "Fire; lost propulsion.",
+          "source": "UKMTO / Marisks"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "LPG tanker, not named",
+          "date": "20 Dec",
+          "location": "Strait, inbound",
+          "outcome": "Hit on bow; fire put out.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tug, not named",
+          "date": "19 Dec",
+          "location": "25 nm NW of Dubai",
+          "outcome": "Fire; crew status not confirmed.",
+          "source": "MSCIO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Ruha Gas (LPG)",
+          "date": "19 Dec",
+          "location": "Moored at Ras Isa, Yemen",
+          "outcome": "Hit during coalition strikes; crew safe.",
+          "source": "Indian ministry"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Fortune Gas (LPG)",
+          "date": "18 Dec",
+          "location": "At anchor 13 nm E of Fujairah",
+          "outcome": "Hull and engine-room damage.",
+          "source": "Marisks"
+        },
+        {
+          "status": "claim",
+          "vessel": "12 vessels, then two more",
+          "date": "22–25 Dec",
+          "location": "Not independently located",
+          "outcome": "Iran's navy and the IRGC claim mine hits; unverified. JMIC says no authority has confirmed them.",
+          "source": "IRNA / IRGC"
+        }
+      ],
+      "hormuz": [
+        {
+          "value": "20+",
+          "label": "Vessels reported hit; 13 were at anchor, moored or in a transfer area",
+          "source": "DDS count, 18–24 Dec"
+        },
+        {
+          "value": "183",
+          "label": "Incidents confirmed since the war began; 30 seafarers killed",
+          "source": "IMO, to 24 Dec"
+        },
+        {
+          "value": "~33",
+          "label": "US-assisted transits a day",
+          "source": "DDS Weekly, Issue 022"
+        },
+        {
+          "value": "9.9m b/d",
+          "label": "Average crude flow through Hormuz",
+          "source": "Kpler"
+        }
+      ],
+      "riskAdvice": "Treat every waiting or transfer area in the Gulf region as exposed, including Sohar. Cut time alongside, keep engines ready and agree the break-away signal before mooring. Expect GPS errors, fix positions by radar and visual bearings, and follow the latest UKMTO and JMIC advisories.",
+      "freight": [
+        {
+          "market": "VLCC",
+          "score": 3,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Shuttle surplus; tone weaker."
+        },
+        {
+          "market": "Suezmax",
+          "score": 3,
+          "trend": "down",
+          "trendLabel": "Easing",
+          "read": "Soft European demand."
+        },
+        {
+          "market": "Aframax",
+          "score": 4,
+          "trend": "down",
+          "trendLabel": "Easing",
+          "read": "US Gulf off its peak."
+        },
+        {
+          "market": "LR2",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Flat at a high level."
+        },
+        {
+          "market": "LR1",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Firm alongside LR2; no separate data."
+        },
+        {
+          "market": "MR Pacific",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Korean exports support."
+        },
+        {
+          "market": "MR Atlantic",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Near its peak."
+        },
+        {
+          "market": "LPG",
+          "score": 4,
+          "trend": "down",
+          "trendLabel": "Easing",
+          "read": "US routes easing."
+        },
+        {
+          "market": "LNG",
+          "score": 3,
+          "trend": "down",
+          "trendLabel": "Easing",
+          "read": "Available ships weigh on rates."
+        }
+      ],
+      "freightSignal": "Four scores move down: Suezmax, Aframax, LPG and LNG. None move up. Attacks rose while most rates fell, because ships are plentiful and cargo is still moving. Another attack on a pipeline or loading port would reverse this quickly.",
+      "outlookPeriod": "26 December 2026 to 1 January 2027",
+      "outlook": [
+        {
+          "market": "Crude oil",
+          "base": "Brent (March) US$85–94.",
+          "up": "A loading port or hub shuts.",
+          "down": "Attacks pause; 2027 surplus leads."
+        },
+        {
+          "market": "Crude tankers",
+          "base": "VLCC 3/5; midsize easing.",
+          "up": "Long waits tie up ships.",
+          "down": "Shuttle surplus grows."
+        },
+        {
+          "market": "Product tankers",
+          "base": "Firm, with a holiday lull.",
+          "up": "More Russian refinery outages.",
+          "down": "US Gulf cargoes thin out."
+        },
+        {
+          "market": "Bunkers",
+          "base": "Singapore VLSFO US$745–800.",
+          "up": "Oil spike or barge delays.",
+          "down": "Lower crude, rising stocks."
+        },
+        {
+          "market": "Southeast Asia",
+          "base": "Tight supply into January.",
+          "up": "New Year backlog.",
+          "down": "Slots free up after the holidays."
+        }
+      ],
+      "watch": [
+        "Sohar: whether operators move transfers again, and where to.",
+        "1 January: how Iran applies its Israeli port-call ban, and to whom.",
+        "30 December: expiry of the Brent February contract in thin trading.",
+        "Red Sea: Houthi warnings to ships at Saudi ports after Ras Isa and Jazan.",
+        "War-risk cover: new quotes for the Gulf of Oman after the Sohar attacks.",
+        "Port Klang and Singapore: how quickly supply recovers after New Year."
+      ],
+      "sources": "Integr8 Fuels, ENGINE, Reuters, Bloomberg, EIA, UKMTO, JMIC, MSCIO, Marisks, Vanguard, Riviera, Iraqi, Indian and Saudi authorities, IRNA, IRGC, IMO, Marine Insight, Manifold Times, Kpler, Seatrade Maritime, Windward, Legal 500, ReCAAP ISC and DDS Marine market intelligence."
+    },
+    "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-022.pdf",
+    "published": true
   }
 ]

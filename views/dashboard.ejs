@@ -33,6 +33,11 @@
     var ax = axis(Math.min.apply(null, vals), Math.max.apply(null, vals), 4);
     var x = function (i) { return L + (W - L - R) * (points.length === 1 ? 0.5 : i / (points.length - 1)); };
     var y = function (v) { return T + (H - T - B) * (1 - (v - ax.lo) / (ax.hi - ax.lo)); };
+    // Leave room under the lowest point so its label clears the date axis.
+    if (H - B - y(Math.min.apply(null, vals)) < 10) {
+      ax.lo -= ax.ticks[1] - ax.ticks[0];
+      ax.ticks.unshift(ax.lo);
+    }
     var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="w-full h-auto" role="img" aria-label="' + esc(opts.aria) + '" font-family="Jost, sans-serif">';
     ax.ticks.forEach(function (t) {
       s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(t).toFixed(1) + '" y2="' + y(t).toFixed(1) + '" stroke="#E9E0CB" stroke-width="1"/>';
@@ -183,7 +188,7 @@
       <div class="mt-7 grid sm:grid-cols-3 gap-3">
         <% dash.oil.forEach(function (o) { %>
           <div class="<%= card %> p-5">
-            <span class="block text-[10px] font-heading font-bold uppercase tracking-[0.1em] text-slate-500"><%= o.label %> &middot; <%= dash.oilPriceNote || 'Friday close' %></span>
+            <span class="block text-[10px] font-heading font-bold uppercase tracking-[0.1em] text-slate-500"><%= o.label %> &middot; <%= o.when || dash.oilPriceNote || 'Friday close' %></span>
             <span class="block mt-1 font-heading text-2xl font-extrabold text-navy tabular-nums"><%= o.value %></span>
             <span class="block mt-1.5 text-sm text-ink"><%= o.direction === 'down' ? '▼' : (o.direction === 'up' ? '▲' : '▬') %> <%= o.note %></span>
             <span class="block mt-2 font-heading text-[11px] text-slate-500"><%= o.source %></span>
@@ -273,6 +278,8 @@
       <%
         var confirmed = dash.incidents.filter(function (i) { return i.status === 'confirmed'; });
         var claims = dash.incidents.filter(function (i) { return i.status === 'claim'; });
+        // One side much longer than the other: stack the groups, two cards a row.
+        var stacked = Math.abs(confirmed.length - claims.length) > 6;
       %>
       <p class="mt-3 text-ink max-w-3xl">Confirmed incidents and unverified claims are kept apart. A claim stays a claim until UKMTO, a flag state or an owner confirms it. <%= dash.incidentsNote || '' %></p>
       <div class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-3">
@@ -284,14 +291,14 @@
           </div>
         <% }); %>
       </div>
-      <div class="mt-4 grid lg:grid-cols-2 gap-4 items-start">
+      <div class="mt-4 grid <%= stacked ? 'gap-6' : 'lg:grid-cols-2 gap-4' %> items-start">
         <% [{ title: 'Reported by named sources', rows: confirmed, claim: false }, { title: dash.claimsTitle || 'Iranian claims, unverified', rows: claims, claim: true }].forEach(function (group) { %>
           <div>
             <div class="flex items-center gap-2.5">
               <span class="h-2.5 w-2.5 <%= group.claim ? 'rotate-45 border-2 border-red-700' : 'rounded-full bg-navy' %>"></span>
               <h3 class="font-heading text-sm font-bold uppercase tracking-[0.08em] text-navy"><%= group.title %> &middot; <%= group.rows.length %></h3>
             </div>
-            <div class="mt-3 space-y-3">
+            <div class="mt-3 <%= stacked ? 'grid lg:grid-cols-2 gap-3' : 'space-y-3' %>">
               <% group.rows.forEach(function (inc) { %>
                 <article class="<%= card %> p-5 border-l-4 <%= group.claim ? 'border-l-red-700 border-dashed' : 'border-l-navy' %>">
                   <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
@@ -319,7 +326,7 @@
     <section id="freight" class="scroll-mt-28">
       <span class="<%= eyebrow %>">05 &middot; Freight</span>
       <h2 class="mt-2 font-heading text-2xl md:text-3xl font-bold text-navy">DDS freight sentiment</h2>
-      <p class="mt-3 text-ink max-w-3xl">DDS Marine's own 1–5 assessment (1 weak, 3 balanced, 5 exceptionally firm). Not a third-party benchmark or a freight quotation.</p>
+      <p class="mt-3 text-ink max-w-3xl">DDS Marine's own 1–5 assessment (1 weak, 3 balanced, 5 very firm). Not a third-party benchmark or a freight quotation.</p>
       <div class="mt-6 <%= card %> divide-y divide-hairline">
         <% dash.freight.forEach(function (f) { %>
           <div class="grid grid-cols-[84px_1fr] sm:grid-cols-[110px_150px_110px_1fr] items-center gap-x-4 gap-y-1.5 px-5 py-3.5">
