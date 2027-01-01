@@ -469,6 +469,38 @@ function latestDate(items) {
   return items.map((i) => i.date).filter(Boolean).sort().pop() || null;
 }
 
+// Search results cut titles at about 65 characters: use the first version
+// that fits, or the last (shortest) one.
+const fitTitle = (...options) => options.find((t) => t.length <= 65) || options[options.length - 1];
+
+// RSS feed of the weekly issues and blog posts, newest first.
+app.get('/rss.xml', (req, res) => res.redirect(301, '/feed.xml'));
+app.get('/feed.xml', (req, res) => {
+  const items = [
+    ...loadIntelligenceIssues().map((i) => ({
+      title: `Issue ${String(i.issueNumber).padStart(3, '0')}: ${i.headline || i.title}`,
+      url: `${SITE_URL}/intelligence/${i.slug}`, date: i.date, text: i.excerpt, category: 'Weekly Maritime Intelligence'
+    })),
+    ...loadBlogPosts().map((p) => ({
+      title: p.title, url: `${SITE_URL}/blog/${p.slug}`, date: p.date, text: p.excerpt, category: 'Blog'
+    }))
+  ].sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30);
+  const rssDate = (d) => new Date(d).toUTCString();
+
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
+    + '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
+    + '  <title>DDS Marine: Maritime Intelligence and News</title>\n'
+    + `  <link>${SITE_URL}/intelligence</link>\n`
+    + '  <description>Weekly maritime intelligence and company news from DDS Marine Energy Services, Malaysia.</description>\n'
+    + '  <language>en</language>\n'
+    + `  <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />\n`
+    + (items.length ? `  <lastBuildDate>${rssDate(items[0].date)}</lastBuildDate>\n` : '')
+    + items.map((i) => `  <item>\n    <title>${escapeHtml(i.title)}</title>\n    <link>${i.url}</link>\n    <guid isPermaLink="true">${i.url}</guid>\n    <pubDate>${rssDate(i.date)}</pubDate>\n    <category>${i.category}</category>\n    <description>${escapeHtml(i.text)}</description>\n  </item>\n`).join('')
+    + '</channel>\n</rss>\n';
+
+  res.type('application/rss+xml').send(xml);
+});
+
 // Built from the JSON data files on each request, so every published blog
 // post, intelligence issue and job posting is listed automatically — no
 // hand-editing when new content goes up.
@@ -528,6 +560,7 @@ app.get('/llms.txt', (req, res) => {
     `- [Partners](${SITE_URL}/partners): industry partners and alliance network.`,
     `- [Team](${SITE_URL}/team): leadership and specialists.`,
     `- [Contact](${SITE_URL}/contact): enquiries and office locations.`,
+    `- [News feed (RSS)](${SITE_URL}/feed.xml): the latest weekly issues and blog posts.`,
     '',
     '## Service pages',
     '',
@@ -798,7 +831,8 @@ app.get('/blog/:slug', (req, res) => {
     });
 
     res.render('blog', {
-        title: post.title + ' | DDS Marine Blog',
+        // "seoTitle" is an optional shorter title for search results only.
+        title: fitTitle((post.seoTitle || post.title) + ' | DDS Marine Blog', (post.seoTitle || post.title) + ' | DDS Marine'),
         // An optional "description" field overrides the excerpt for search
         // and share previews; the excerpt still drives the blog cards.
         description: metaDescription(post.description || post.excerpt),
@@ -875,7 +909,7 @@ app.get('/careers/:slug', (req, res) => {
     if (posting.validThrough) jobSchema.validThrough = posting.validThrough;
 
     res.render('careers', {
-        title: posting.title + ' | Careers | DDS Marine',
+        title: fitTitle(posting.title + ' | Careers | DDS Marine', posting.title + ' | DDS Marine'),
         description: metaDescription(posting.excerpt),
         path: '/careers/' + posting.slug,
         crumbName: posting.title,
@@ -952,7 +986,7 @@ app.get('/intelligence/:slug', (req, res) => {
 
     const issueNo = String(issue.issueNumber).padStart(3, '0');
     const pageTitle = issue.headline
-        ? `Issue ${issueNo}: ${issue.headline} | DDS Marine`
+        ? fitTitle(`Issue ${issueNo}: ${issue.headline} | DDS Marine`, `${issue.headline} | DDS Issue ${issueNo}`)
         : issue.title + ' | DDS Marine';
 
     const articleSchema = ldJson({
