@@ -12,23 +12,6 @@ const SMTP_USER = process.env.SMTP_USER || 'info@ddsmarine.com';
 const SMTP_PASS = process.env.SMTP_PASS;
 const LEAD_TO_EMAIL = process.env.LEAD_TO_EMAIL || 'info@ddsmarine.com';
 
-// The mail server is moving from its own self-signed certificate to an official
-// one. Until that has happened the site accepts either: the official one through
-// the normal checks, or exactly the self-signed one saved in this file.
-// Afterwards delete the file, and only the normal checks remain.
-const CERT_FILE = process.env.SMTP_CERT_FILE || path.join(__dirname, 'mail-server-cert.pem');
-
-function trustSettings() {
-  if (!fs.existsSync(CERT_FILE)) return {}; // normal certificate checks
-  const pem = fs.readFileSync(CERT_FILE, 'utf8');
-  const saved = new crypto.X509Certificate(pem).fingerprint256;
-  return {
-    ca: [...tls.getCACertificates(), pem],
-    checkServerIdentity: (host, cert) =>
-      cert.fingerprint256 === saved ? undefined : tls.checkServerIdentity(host, cert)
-  };
-}
-
 const COPY_DIR = path.join(process.env.DATA_DIR || path.join(__dirname, 'data'), 'enquiries');
 const COPY_DAYS = 90;
 const DAY_MS = 24 * 60 * 60 * 1000;
@@ -40,7 +23,6 @@ const transport = SMTP_PASS
       secure: SMTP_PORT === 465,
       requireTLS: true, // never send the password over an unencrypted link
       auth: { user: SMTP_USER, pass: SMTP_PASS },
-      tls: trustSettings(),
       connectionTimeout: 15000,
       greetingTimeout: 15000,
       socketTimeout: 20000
