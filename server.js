@@ -8,13 +8,10 @@ const bodyParser = require('body-parser');
 const compression = require('compression');
 const { marked } = require('marked');
 const { visitorCounter } = require('./visitor-counter');
+const { handleLead, startLeadMail } = require('./lead-mail');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-
-const RESEND_API_KEY = process.env.RESEND_API_KEY;
-const LEAD_TO_EMAIL = process.env.LEAD_TO_EMAIL || 'info@ddsmarine.com';
-const RESEND_FROM = process.env.RESEND_FROM || 'DDS Marine Website <onboarding@resend.dev>';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -23,48 +20,6 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
-}
-
-// Sends a contact-form submission to LEAD_TO_EMAIL via the Resend API
-// (https://api.resend.com/emails). Throws on any failure — the caller
-// decides how to handle that (never silently treat a failed send as
-// success).
-async function sendLeadEmail({ name, company, email, phone, subject, message }) {
-  if (!RESEND_API_KEY) {
-    throw new Error('RESEND_API_KEY is not set — cannot send contact form email.');
-  }
-
-  const html = `
-    <h2>New Website Enquiry</h2>
-    <p><strong>Name:</strong> ${escapeHtml(name)}</p>
-    <p><strong>Company:</strong> ${escapeHtml(company) || '&mdash;'}</p>
-    <p><strong>Email:</strong> ${escapeHtml(email)}</p>
-    <p><strong>Phone:</strong> ${escapeHtml(phone) || '&mdash;'}</p>
-    <p><strong>Subject:</strong> ${escapeHtml(subject)}</p>
-    <p><strong>Message:</strong><br>${escapeHtml(message).replace(/\n/g, '<br>')}</p>
-  `.trim();
-
-  const res = await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: {
-      'Authorization': `Bearer ${RESEND_API_KEY}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      from: RESEND_FROM,
-      to: [LEAD_TO_EMAIL],
-      reply_to: email,
-      subject: `New Website Enquiry: ${subject}`,
-      html,
-    }),
-  });
-
-  if (!res.ok) {
-    const body = await res.text().catch(() => '');
-    throw new Error(`Resend API responded ${res.status}: ${body}`);
-  }
-
-  return res.json();
 }
 
 // Set EJS as the view engine
@@ -1025,7 +980,6 @@ app.get('/intelligence/:slug', (req, res) => {
     });
 });
 
-// Contact form handler — sends the lead to LEAD_TO_EMAIL via Resend.
 // Contact-form flood protection: at most 5 submissions per visitor IP per
 // hour, held in memory (resets on restart, which is fine for this purpose).
 const FORM_LIMIT = 5, FORM_WINDOW_MS = 60 * 60 * 1000;
@@ -1043,7 +997,7 @@ function formRateLimited(ip) {
 const FIELD_MAX = { name: 120, company: 160, email: 200, phone: 40, subject: 200, message: 5000 };
 const EMAIL_RE = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
 
-// Contact form handler — sends the lead to LEAD_TO_EMAIL via Resend.
+// Contact form handler: keeps a copy and emails the enquiry (lead-mail.js).
 app.post('/send-mail', async (req, res) => {
     const body = req.body || {};
     // Honeypot: the "website" field is hidden from people; bots fill it in.
@@ -1064,8 +1018,8 @@ app.post('/send-mail', async (req, res) => {
     }
 
     try {
-        await sendLeadEmail({ name, company, email, phone, subject: subject.replace(/[\r\n]+/g, ' '), message });
-        console.log(`Contact form lead sent to ${LEAD_TO_EMAIL} - Subject: ${subject}`);
+        await handleLead({ name, company, email, phone, subject: subject.replace(/[\r\n]+/g, ' '), message });
+        console.log('Contact form enquiry emailed.');
         res.redirect('/thankyou');
     } catch (err) {
         console.error('Failed to send contact form email:', err.message);
@@ -1086,4 +1040,5 @@ app.use((req, res, next) => {
 // Start server
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
+    startLeadMail();
 });
