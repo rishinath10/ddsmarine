@@ -15,6 +15,9 @@ const LEAD_TO_EMAIL = process.env.LEAD_TO_EMAIL || 'info@ddsmarine.com';
 // Our mail server uses a self-signed certificate, so the site trusts exactly
 // the one saved in this file and no other. If the mail server's certificate is
 // replaced, sending stops and the start-up log prints the new one to save here.
+// It is Poste.io's stock certificate, which other Poste.io servers share: fine
+// while the site and mail server run on the same machine, but replace it with an
+// official certificate (and delete the file) if they are ever separated.
 const CERT_FILE = process.env.SMTP_CERT_FILE || path.join(__dirname, 'mail-server-cert.pem');
 
 function pinnedCertificate() {
