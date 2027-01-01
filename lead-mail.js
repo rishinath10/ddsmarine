@@ -12,22 +12,20 @@ const SMTP_USER = process.env.SMTP_USER || 'info@ddsmarine.com';
 const SMTP_PASS = process.env.SMTP_PASS;
 const LEAD_TO_EMAIL = process.env.LEAD_TO_EMAIL || 'info@ddsmarine.com';
 
-// Our mail server uses a self-signed certificate, so the site trusts exactly
-// the one saved in this file and no other. If the mail server's certificate is
-// replaced, sending stops and the start-up log prints the new one to save here.
-// It is Poste.io's stock certificate, which other Poste.io servers share: fine
-// while the site and mail server run on the same machine, but replace it with an
-// official certificate (and delete the file) if they are ever separated.
+// The mail server is moving from its own self-signed certificate to an official
+// one. Until that has happened the site accepts either: the official one through
+// the normal checks, or exactly the self-signed one saved in this file.
+// Afterwards delete the file, and only the normal checks remain.
 const CERT_FILE = process.env.SMTP_CERT_FILE || path.join(__dirname, 'mail-server-cert.pem');
 
-function pinnedCertificate() {
+function trustSettings() {
   if (!fs.existsSync(CERT_FILE)) return {}; // normal certificate checks
   const pem = fs.readFileSync(CERT_FILE, 'utf8');
-  const expected = new crypto.X509Certificate(pem).fingerprint256;
+  const saved = new crypto.X509Certificate(pem).fingerprint256;
   return {
-    ca: [pem],
+    ca: [...tls.getCACertificates(), pem],
     checkServerIdentity: (host, cert) =>
-      cert.fingerprint256 === expected ? undefined : new Error('The mail server certificate has changed.')
+      cert.fingerprint256 === saved ? undefined : tls.checkServerIdentity(host, cert)
   };
 }
 
@@ -42,7 +40,7 @@ const transport = SMTP_PASS
       secure: SMTP_PORT === 465,
       requireTLS: true, // never send the password over an unencrypted link
       auth: { user: SMTP_USER, pass: SMTP_PASS },
-      tls: pinnedCertificate(),
+      tls: trustSettings(),
       connectionTimeout: 15000,
       greetingTimeout: 15000,
       socketTimeout: 20000
