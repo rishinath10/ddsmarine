@@ -4252,5 +4252,533 @@
     },
     "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-022.pdf",
     "published": true
+  },
+  {
+    "slug": "issue-023",
+    "issueNumber": 23,
+    "title": "DDS Weekly Maritime Intelligence — Issue 023",
+    "headline": "Attacks Return to Ships Moving Through Hormuz",
+    "date": "2027-01-01",
+    "coverImage": "/assets/hero-ship.jpg",
+    "excerpt": "At least 17 vessels are reported hit in the last week of 2026, and eight of the 13 ships attacked were under way in the Strait of Hormuz. Brent falls to US$84.32, then jumps 7% on the last day of the year to US$90.33; Singapore VLSFO is US$764–785 and HSFO takes longer to book.",
+    "stats": [
+      {
+        "label": "Brent Crude",
+        "value": "US$90.33/bbl",
+        "change": "▲ Thursday's settlement, March contract; up 7.1% on the day and 2.4% on the week",
+        "direction": "up"
+      },
+      {
+        "label": "WTI Crude",
+        "value": "US$80.87/bbl",
+        "change": "▬ Thursday's settlement; little changed on the week after a 5.9% rise on the day",
+        "direction": "flat"
+      },
+      {
+        "label": "Vessels Hit",
+        "value": "At least 17",
+        "change": "▼ 25–31 Dec, against 20 last week; 13 in attacks on shipping, plus four tankers struck by the Saudi-led coalition at Ras Isa",
+        "direction": "down"
+      },
+      {
+        "label": "Singapore VLSFO",
+        "value": "US$764–785/mt",
+        "change": "▼ ENGINE about 764, Integr8 785, both on Thursday before oil settled sharply higher",
+        "direction": "down"
+      },
+      {
+        "label": "Singapore Lead Times",
+        "value": "12–19 days",
+        "change": "▲ HSFO on 30 December, up from 12–15; VLSFO 13–18; LSMGO 6–8 (ENGINE)",
+        "direction": "up"
+      },
+      {
+        "label": "Hormuz Traffic",
+        "value": "217 transits",
+        "change": "▬ Confirmed by UKMTO in seven days; about 75% below the pre-conflict level",
+        "direction": "flat"
+      }
+    ],
+    "ceoQuote": "Cargo is moving again. That does not mean it is moving safely.",
+    "riskLevel": "Critical",
+    "contentFile": "content/intelligence/issue-023.md",
+    "highlights": [
+      "At least 17 vessels reported hit, 25–31 December; eight of the 13 ships attacked were under way in Hormuz",
+      "One seafarer killed on Ocean Freedom; three missing from the VLCC Al Faya",
+      "Brent falls to US$84.32, then jumps 7% to US$90.33 on reports of possible new US strikes",
+      "Middle East oil exports reach 23.8m b/d in December, the most since the war began",
+      "Singapore VLSFO US$764–785; HSFO lead times grow to 12–19 days",
+      "Iran's Israeli port-call ban and the EU's ban on long-term Russian LNG begin",
+      "Port of Tanjung Pelepas delivers green methanol alongside cargo work",
+      "All nine DDS freight scores held over the holidays",
+      "Seven-Day Outlook"
+    ],
+    "dashboard": {
+      "dataCutoff": "2027-01-01",
+      "coverage": "25 December 2026 to 1 January 2027",
+      "summary": "Oil is flowing, but through the most dangerous water in the region. Most of the ships attacked this week were under way in Hormuz. Brent fell to US$84.32, then jumped 7% on the last day of the year. Singapore bunker prices do not yet show that jump.",
+      "bluf": [
+        {
+          "title": "The danger is back in the strait",
+          "text": "At least 17 vessels were reported hit from 25 to 31 December. Eight of the 13 ships attacked were moving through Hormuz. Plan the transit and the anchorage as two separate risks."
+        },
+        {
+          "title": "Oil jumps on the last day",
+          "text": "Brent settled at US$90.33 on Thursday, up 7.1% on the day, on reports that the US may resume strikes on Iran. President Trump later said no decision had been made."
+        },
+        {
+          "title": "Two bans begin",
+          "text": "Ships calling at an Israeli port from 1 January face a 24-month ban from Hormuz. EU buyers can no longer import Russian LNG under long-term contracts."
+        },
+        {
+          "title": "Book Singapore HSFO early",
+          "text": "HSFO lead times have grown to 12–19 days. VLSFO is US$764–785/mt, priced before Thursday's oil jump, so expect firmer quotes from Monday."
+        }
+      ],
+      "oil": [
+        {
+          "label": "Brent crude (Mar)",
+          "value": "US$90.33/bbl",
+          "note": "Up 7.1% on the day and 2.4% on the week; 84.32 on Wednesday",
+          "direction": "up",
+          "source": "Global Oil Shock / Reuters"
+        },
+        {
+          "label": "WTI crude (Feb)",
+          "value": "US$80.87/bbl",
+          "note": "Little changed on the week, after a 5.9% rise on the day",
+          "direction": "flat",
+          "source": "Global Oil Shock / Reuters"
+        },
+        {
+          "label": "US crude stocks",
+          "value": "428.3m bbl",
+          "note": "Up 5.0m bbl; analysts had expected a fall of 2.1m",
+          "direction": "up",
+          "source": "EIA",
+          "when": "Week to 25 Dec"
+        }
+      ],
+      "oilPriceNote": "Settlement, Thu 31 Dec",
+      "brentWeek": [
+        {
+          "label": "Thu 24 Dec",
+          "value": 88.22,
+          "kind": "Settlement"
+        },
+        {
+          "label": "Wed 30 Dec",
+          "value": 84.32,
+          "kind": "Settlement"
+        },
+        {
+          "label": "Thu 31 Dec",
+          "value": 90.33,
+          "kind": "Settlement"
+        }
+      ],
+      "brentWeekNote": "US$/bbl, March contract, the three settlements published in Issue 023. The February contract, shown last week at 90.80, expired on Wednesday at 87.03. Markets closed on Friday 1 January.",
+      "baseCase": "Brent (March contract, US$90.33 on Thursday) trades US$85–96 from 2 to 8 January. New US strikes or a closed loading port could lift it above US$96; a clear step back from strikes could take it below US$85.",
+      "bunkers": [
+        {
+          "grade": "VLSFO",
+          "hub": "Singapore",
+          "low": 764,
+          "high": 785,
+          "prevLow": 770,
+          "prevHigh": 785
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Singapore",
+          "low": 570,
+          "high": 590,
+          "prevLow": 565,
+          "prevHigh": 575
+        },
+        {
+          "grade": "LSMGO",
+          "hub": "Singapore",
+          "low": 898,
+          "high": 905,
+          "prevLow": 937,
+          "prevHigh": 950
+        },
+        {
+          "grade": "VLSFO",
+          "hub": "Fujairah",
+          "low": 795,
+          "high": 795,
+          "prevLow": 795,
+          "prevHigh": 795
+        },
+        {
+          "grade": "HSFO",
+          "hub": "Fujairah",
+          "low": 590,
+          "high": 590,
+          "prevLow": 575,
+          "prevHigh": 575
+        }
+      ],
+      "bunkerNote": "Singapore ranges span ENGINE (about, worked out from its daily changes to 17:00 SGT) and Integr8, both 31 December and before oil settled sharply higher. Fujairah figures are Integr8 indications; its VLSFO price has not moved since 18 December. Lead times: VLSFO 13–18 days, HSFO 12–19, LSMGO 6–8.",
+      "premiumHistory": [
+        {
+          "issue": 9,
+          "label": "25 Sep",
+          "low": 85,
+          "high": 122
+        },
+        {
+          "issue": 10,
+          "label": "2 Oct",
+          "low": 85,
+          "high": 85
+        },
+        {
+          "issue": 11,
+          "label": "9 Oct",
+          "low": 75,
+          "high": 82
+        },
+        {
+          "issue": 12,
+          "label": "16 Oct",
+          "low": 50,
+          "high": 66
+        },
+        {
+          "issue": 13,
+          "label": "23 Oct",
+          "low": 33,
+          "high": 40
+        },
+        {
+          "issue": 14,
+          "label": "30 Oct",
+          "low": -12,
+          "high": -5
+        },
+        {
+          "issue": 15,
+          "label": "6 Nov",
+          "low": 0,
+          "high": 22
+        },
+        {
+          "issue": 16,
+          "label": "13 Nov",
+          "low": -60,
+          "high": 5
+        },
+        {
+          "issue": 17,
+          "label": "20 Nov",
+          "low": -15,
+          "high": -14
+        },
+        {
+          "issue": 18,
+          "label": "27 Nov",
+          "low": -46,
+          "high": -23
+        },
+        {
+          "issue": 19,
+          "label": "4 Dec",
+          "low": -2,
+          "high": 25
+        },
+        {
+          "issue": 20,
+          "label": "11 Dec",
+          "low": -20,
+          "high": -7
+        },
+        {
+          "issue": 21,
+          "label": "18 Dec",
+          "low": -7,
+          "high": 10
+        },
+        {
+          "issue": 22,
+          "label": "24 Dec",
+          "low": 10,
+          "high": 21
+        },
+        {
+          "issue": 23,
+          "label": "31 Dec",
+          "low": 10,
+          "high": 10
+        }
+      ],
+      "incidentsNote": "At least 17 vessels were reported hit, 25–31 December: 13 in attacks on shipping, eight of them under way in Hormuz, plus four tankers struck by the Saudi-led coalition at Ras Isa. Near misses are not counted.",
+      "claimsTitle": "Claims and unconfirmed reports",
+      "incidents": [
+        {
+          "status": "confirmed",
+          "vessel": "Al Faya (VLCC)",
+          "date": "31 Dec",
+          "location": "Strait, heading for Fujairah",
+          "outcome": "Fire; three missing.",
+          "source": "Indian government"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "31 Dec",
+          "location": "9 nm N of Sohar",
+          "outcome": "Explosion on port side; crew safe.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Ursus Arctos (crude)",
+          "date": "30 Dec",
+          "location": "Discharging at Jazan",
+          "outcome": "Drones hit foredeck, fire; crew safe.",
+          "source": "UKMTO / Vanguard"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "YT Victory (car carrier)",
+          "date": "30 Dec",
+          "location": "At anchor 5 nm E of Fujairah",
+          "outcome": "Fire, put out; crew evacuated.",
+          "source": "UKMTO / Baird"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "29 Dec",
+          "location": "Strait, inbound",
+          "outcome": "Fire put out; needed assistance.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Ocean Freedom (bulk carrier)",
+          "date": "28 Dec",
+          "location": "9 nm E of Kumzar, outbound",
+          "outcome": "Bridge hit; one seafarer killed.",
+          "source": "UKMTO / India"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Bu Samra (LNG)",
+          "date": "28 Dec",
+          "location": "7 nm N of Khasab, outbound",
+          "outcome": "Damage being assessed; crew safe.",
+          "source": "UKMTO / Nakilat"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "28 Dec",
+          "location": "Strait, outbound",
+          "outcome": "Port side hit; fire put out.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "27 Dec",
+          "location": "Strait, inbound",
+          "outcome": "Crew safe; damage not stated.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "26 Dec",
+          "location": "Strait, outbound",
+          "outcome": "Sailed on; crew safe.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "26 Dec",
+          "location": "69 nm NE of Al Jubail",
+          "outcome": "Engine room hit, fire; crew safe.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Four tankers",
+          "date": "26 Dec",
+          "location": "At anchor off Ras Isa, Yemen",
+          "outcome": "Struck by the Saudi-led coalition; casualties not reported.",
+          "source": "Coalition / JMIC"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "25 Dec",
+          "location": "66 nm NE of Al Jubail",
+          "outcome": "Fire, put out; crew safe.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "confirmed",
+          "vessel": "Tanker, not named",
+          "date": "25 Dec",
+          "location": "Strait, inbound",
+          "outcome": "Minor damage; sailed on.",
+          "source": "UKMTO"
+        },
+        {
+          "status": "claim",
+          "vessel": "Up to 13 tankers",
+          "date": "30–31 Dec",
+          "location": "Not independently located",
+          "outcome": "Iran's navy and the IRGC claim mine hits over two nights; unverified. JMIC says no authority has confirmed any mine strike.",
+          "source": "Iranian navy / IRGC"
+        },
+        {
+          "status": "claim",
+          "vessel": "26 drifting mines",
+          "date": "26–31 Dec",
+          "location": "Red Sea",
+          "outcome": "The Saudi-led coalition says it removed them; not independently confirmed.",
+          "source": "Saudi-led coalition"
+        }
+      ],
+      "hormuz": [
+        {
+          "value": "217",
+          "label": "Transits confirmed in seven days, about 75% below the pre-conflict level",
+          "source": "UKMTO"
+        },
+        {
+          "value": "192",
+          "label": "Incidents confirmed since the war began; 33 deaths",
+          "source": "IMO, before 31 Dec"
+        },
+        {
+          "value": "~39",
+          "label": "US-assisted transits a day, 27–30 December",
+          "source": "DDS Weekly, Issue 023"
+        },
+        {
+          "value": "22",
+          "label": "Vessels struck in Hormuz since 1 December",
+          "source": "JMIC"
+        }
+      ],
+      "riskAdvice": "Plan the transit and the anchorage as two separate risks. Keep crew off open decks during the transit where duties allow, stay 30 nm from US naval units, keep watch on VHF Channel 16, and follow the latest UKMTO and JMIC advisories.",
+      "freight": [
+        {
+          "market": "VLCC",
+          "score": 3,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Steadier after a long fall."
+        },
+        {
+          "market": "Suezmax",
+          "score": 3,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "No new data."
+        },
+        {
+          "market": "Aframax",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Below the peak, still high."
+        },
+        {
+          "market": "LR2",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Few ships available."
+        },
+        {
+          "market": "LR1",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Naphtha and short-haul support."
+        },
+        {
+          "market": "MR Pacific",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Korean exports support."
+        },
+        {
+          "market": "MR Atlantic",
+          "score": 5,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Strong December, may be seasonal."
+        },
+        {
+          "market": "LPG",
+          "score": 4,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Cooling on US routes."
+        },
+        {
+          "market": "LNG",
+          "score": 3,
+          "trend": "flat",
+          "trendLabel": "Steady",
+          "read": "Available ships weigh on rates."
+        }
+      ],
+      "freightSignal": "All nine scores are unchanged. We found no new weekly tanker rate report after 24 December, so this means not enough evidence, not a calm market. First test: Gulf VLCC rates when full trading resumes on Monday 4 January.",
+      "outlookPeriod": "2 to 8 January 2027",
+      "outlook": [
+        {
+          "market": "Crude oil",
+          "base": "Brent (March) US$85–96.",
+          "up": "US strikes or a port shutdown.",
+          "down": "Strikes ruled out; stocks keep rising."
+        },
+        {
+          "market": "Crude tankers",
+          "base": "VLCC 3/5; steady.",
+          "up": "Owners avoid the Gulf.",
+          "down": "More shuttle ships than cargo."
+        },
+        {
+          "market": "Product tankers",
+          "base": "Firm but fragile.",
+          "up": "US diesel exports stay strong.",
+          "down": "LR2s return to clean cargoes."
+        },
+        {
+          "market": "Bunkers",
+          "base": "Singapore VLSFO US$750–810.",
+          "up": "Thursday's oil jump passes through.",
+          "down": "Oil gives back the gain."
+        },
+        {
+          "market": "Southeast Asia",
+          "base": "HSFO tight, LSMGO easier.",
+          "up": "Post-holiday rush.",
+          "down": "Barge slots reopen."
+        }
+      ],
+      "watch": [
+        "Washington: any decision on new strikes, and how Iran responds.",
+        "Monday 4 January: the first full trading day, for oil, freight and bunkers.",
+        "The strait: whether attacks on ships under way continue, and in which direction.",
+        "Israeli port calls: the first sign of how Iran applies its new ban.",
+        "Saudi Red Sea ports: whether the Houthis act on their evacuation notice.",
+        "Russian LNG: where the first cargoes barred from the EU are sent."
+      ],
+      "sources": "Integr8 Fuels, ENGINE, Global Oil Shock, Reuters, Kpler via Bloomberg, EIA, UKMTO, JMIC, Nakilat, Vanguard, Baird Maritime, Indian government, IMO, Argus via YourMaritime, Platts via Hellenic Shipping News, Nortilus, Windward, UANI, Manifold Times, Marine Insight, Palaemon Maritime and DDS Marine market intelligence."
+    },
+    "pdfUrl": "/assets/intelligence/dds-weekly-intelligence-issue-023.pdf",
+    "published": true
   }
 ]
